@@ -1,0 +1,25 @@
+{
+  "name": "psgitech-placement-guides",
+  "version": "2.0.0",
+  "description": "PSG iTech Placement & GATE Preparation Portal — React + Express + MySQL",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "dev": "npm --workspace=backend run dev",
+    "build": "npm --workspace=frontend run build",
+    "start": "npm --workspace=backend start",
+    "demo": "npm --workspace=backend run demo",
+    "test": "node --test test/*.test.js",
+    "worker": "node backend/src/services/internships/worker.js"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1",
+    "prettier": "^3.10.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,7765 @@
+{
+ "credit": "Adapted from GeoNames IN.zip, https://download.geonames.org/export/dump/ (CC BY 4.0 https://creativecommons.org/licenses/by/4.0/). Selected settlements, ASCII spelling, largest namesake and two district-specific local aliases. State, district, latitude, longitude, GeoNames ID.",
+ "states": [
+  "Andaman and Nicobar Islands",
+  "Andhra Pradesh",
+  "Arunachal Pradesh",
+  "Assam",
+  "Bihar",
+  "Chandigarh",
+  "Chhattisgarh",
+  "Dadra and Nagar Haveli and Daman and Diu",
+  "Delhi",
+  "Goa",
+  "Gujarat",
+  "Haryana",
+  "Himachal Pradesh",
+  "Jammu and Kashmir",
+  "Jharkhand",
+  "Karnataka",
+  "Kerala",
+  "Ladakh",
+  "Lakshadweep",
+  "Madhya Pradesh",
+  "Maharashtra",
+  "Manipur",
+  "Meghalaya",
+  "Mizoram",
+  "Nagaland",
+  "Odisha",
+  "Puducherry",
+  "Punjab",
+  "Rajasthan",
+  "Sikkim",
+  "Tamil Nadu",
+  "Telangana",
+  "Tripura",
+  "Uttar Pradesh",
+  "Uttarakhand",
+  "West Bengal"
+ ],
+ "cities": {
+  "Peelamedu": ["Tamil Nadu","Coimbatore",11.0266,77.00037,1259695],
+  "Abohar": [
+   "Punjab",
+   "Fazilka",
+   30.14453,
+   74.19552,
+   1279403
+  ],
+  "Achalpur": [
+   "Maharashtra",
+   "Amravati Division",
+   21.25665,
+   77.51006,
+   1279390
+  ],
+  "Acharipallam Vaniyakudi": [
+   "Tamil Nadu",
+   "Kanniyakumari",
+   8.17428,
+   77.38486,
+   11655782
+  ],
+  "Adilabad": [
+   "Telangana",
+   "Adilabad",
+   19.67203,
+   78.5359,
+   1279344
+  ],
+  "Adirampattinam": [
+   "Tamil Nadu",
+   "Thanjavur",
+   10.34059,
+   79.37905,
+   1278204
+  ],
+  "Adiyanuthu": [
+   "Tamil Nadu",
+   "Dindigul",
+   10.33075,
+   77.98118,
+   13494692
+  ],
+  "Adoni": [
+   "Andhra Pradesh",
+   "Kurnool",
+   15.62788,
+   77.27495,
+   1279335
+  ],
+  "Agaram": [
+   "Tamil Nadu",
+   "Dindigul",
+   10.44325,
+   77.94848,
+   11677565
+  ],
+  "Agartala": [
+   "Tripura",
+   "West Tripura",
+   23.83605,
+   91.27939,
+   1279290
+  ],
+  "Agra": [
+   "Uttar Pradesh",
+   "Agra",
+   27.18333,
+   78.01667,
+   1279259
+  ],
+  "Ahilyanagar": [
+   "Maharashtra",
+   "Ahmadnagar",
+   19.09457,
+   74.73843,
+   1279228
+  ],
+  "Ahmedabad": [
+   "Gujarat",
+   "Ahmadabad",
+   23.02579,
+   72.58727,
+   1279233
+  ],
+  "Airoli": [
+   "Maharashtra",
+   "Thane",
+   19.15096,
+   72.99625,
+   7279599
+  ],
+  "Aizawl": [
+   "Mizoram",
+   "Aizawl",
+   23.72894,
+   92.71791,
+   1279186
+  ],
+  "Ajmer": [
+   "Rajasthan",
+   "Ajmer",
+   26.4521,
+   74.63867,
+   1279159
+  ],
+  "Akola": [
+   "Maharashtra",
+   "Akola",
+   20.70957,
+   76.9981,
+   1279105
+  ],
+  "Akot": [
+   "Maharashtra",
+   "Akola",
+   21.0963,
+   77.0588,
+   1279094
+  ],
+  "Alampalaiyam": [
+   "Tamil Nadu",
+   "Namakkal",
+   11.36353,
+   77.76773,
+   11556989
+  ],
+  "Alandur": [
+   "Tamil Nadu",
+   "Chengalpattu district",
+   13.0025,
+   80.20611,
+   1279064
+  ],
+  "Alangayam": [
+   "Tamil Nadu",
+   "Tirupattur district",
+   12.62235,
+   78.75207,
+   1279061
+  ],
+  "Alangulam": [
+   "Tamil Nadu",
+   "Tenkasi district",
+   8.86404,
+   77.49937,
+   1279058
+  ],
+  "Alappuzha": [
+   "Kerala",
+   "Alappuzha",
+   9.49004,
+   76.3264,
+   1278985
+  ],
+  "Aligarh": [
+   "Uttar Pradesh",
+   "Aligarh",
+   27.88145,
+   78.07464,
+   1279017
+  ],
+  "Allapuram": [
+   "Tamil Nadu",
+   "Vellore",
+   12.89509,
+   79.12786,
+   13494716
+  ],
+  "Allinagaram": [
+   "Tamil Nadu",
+   "Theni",
+   10.02737,
+   77.47815,
+   1278983
+  ],
+  "Alur": [
+   "Tamil Nadu",
+   "Kanniyakumari",
+   8.19311,
+   77.36428,
+   11655763
+  ],
+  "Alwar": [
+   "Rajasthan",
+   "Alwar",
+   27.56246,
+   76.625,
+   1278946
+  ],
+  "Amalner": [
+   "Maharashtra",
+   "Jalgaon",
+   21.03983,
+   75.05887,
+   1278931
+  ],
+  "Amaravati": [
+   "Andhra Pradesh",
+   "Guntur",
+   16.514,
+   80.516,
+   12261477
+  ],
+  "Ambala": [
+   "Haryana",
+   "Ambala",
+   30.36099,
+   76.79782,
+   1278860
+  ],
+  "Ambala Sadar": [
+   "Haryana",
+   "Ambala",
+   30.33544,
+   76.86265,
+   13157160
+  ],
+  "Ambarnath": [
+   "Maharashtra",
+   "Thane",
+   19.2,
+   73.16667,
+   1278903
+  ],
+  "Ambasamudram": [
+   "Tamil Nadu",
+   "Tirunelveli Kattabo",
+   8.71068,
+   77.4519,
+   1278841
+  ],
+  "Ambattur": [
+   "Tamil Nadu",
+   "Thiruvallur",
+   13.09818,
+   80.16152,
+   1278840
+  ],
+  "Ambikapur": [
+   "Chhattisgarh",
+   "Surguja",
+   23.11892,
+   83.19537,
+   1278827
+  ],
+  "Ambur": [
+   "Tamil Nadu",
+   "Tirupattur district",
+   12.79163,
+   78.71644,
+   1278815
+  ],
+  "Ammainaickanur": [
+   "Tamil Nadu",
+   "Dindigul",
+   10.16707,
+   77.91318,
+   13494700
+  ],
+  "Amravati": [
+   "Maharashtra",
+   "Amravati Division",
+   20.93333,
+   77.75,
+   1278718
+  ],
+  "Amreli": [
+   "Gujarat",
+   "Amreli",
+   21.59983,
+   71.21169,
+   1278715
+  ],
+  "Amritsar": [
+   "Punjab",
+   "Amritsar",
+   31.62234,
+   74.87534,
+   1278710
+  ],
+  "Amroha": [
+   "Uttar Pradesh",
+   "Amroha",
+   28.90314,
+   78.46984,
+   1278708
+  ],
+  "Anaimalai": [
+   "Tamil Nadu",
+   "Coimbatore",
+   10.58303,
+   76.93441,
+   1278692
+  ],
+  "Anaiyur": [
+   "Tamil Nadu",
+   "Madurai",
+   9.96152,
+   78.1118,
+   11664525
+  ],
+  "Anakapalle": [
+   "Andhra Pradesh",
+   "Anakapalli",
+   17.69134,
+   83.00395,
+   1278688
+  ],
+  "Anakaputhur": [
+   "Tamil Nadu",
+   "Chengalpattu district",
+   12.9828,
+   80.1264,
+   9972722
+  ],
+  "Anand": [
+   "Gujarat",
+   "Anand",
+   22.55251,
+   72.9552,
+   1278685
+  ],
+  "Anantapur": [
+   "Andhra Pradesh",
+   "Anantapur",
+   14.67784,
+   77.60813,
+   1278672
+  ],
+  "Anantnag": [
+   "Jammu and Kashmir",
+   "Anantnag",
+   33.73068,
+   75.15418,
+   1278667
+  ],
+  "Andipalayam": [
+   "Tamil Nadu",
+   "Tiruppur",
+   11.09246,
+   77.31225,
+   11184131
+  ],
+  "Andippatti": [
+   "Tamil Nadu",
+   "Theni",
+   9.99797,
+   77.62097,
+   1278625
+  ],
+  "Anjar": [
+   "Gujarat",
+   "Kutch",
+   23.11316,
+   70.02671,
+   1278573
+  ],
+  "Ankleshwar": [
+   "Gujarat",
+   "Bharuch",
+   21.63236,
+   72.99001,
+   1278553
+  ],
+  "Annamalainagar": [
+   "Tamil Nadu",
+   "Cuddalore",
+   11.4,
+   79.73333,
+   1278546
+  ],
+  "Annur": [
+   "Tamil Nadu",
+   "Coimbatore",
+   11.23616,
+   77.10514,
+   1278539
+  ],
+  "Anthiyur": [
+   "Tamil Nadu",
+   "Erode",
+   11.57506,
+   77.59043,
+   1278622
+  ],
+  "Anuppanadi": [
+   "Tamil Nadu",
+   "Madurai",
+   9.90396,
+   78.14326,
+   11664493
+  ],
+  "Arakkonam": [
+   "Tamil Nadu",
+   "Ranipet district",
+   13.08449,
+   79.67053,
+   1278471
+  ],
+  "Aramboli": [
+   "Tamil Nadu",
+   "Kanniyakumari",
+   8.24962,
+   77.52161,
+   1278463
+  ],
+  "Arantangi": [
+   "Tamil Nadu",
+   "Pudukkottai",
+   10.17235,
+   78.99118,
+   1278448
+  ],
+  "Arcot": [
+   "Tamil Nadu",
+   "Ranipet district",
+   12.90569,
+   79.31897,
+   1278432
+  ],
+  "Ariyalur": [
+   "Tamil Nadu",
+   "Ariyalur",
+   11.13849,
+   79.07556,
+   1278405
+  ],
+  "Arni": [
+   "Tamil Nadu",
+   "Tiruvannamalai",
+   12.66771,
+   79.28529,
+   1278454
+  ],
+  "Arrah": [
+   "Bihar",
+   "Bhojpur",
+   25.55629,
+   84.66335,
+   1278483
+  ],
+  "Arumanai": [
+   "Tamil Nadu",
+   "Kanniyakumari",
+   8.36696,
+   77.24333,
+   8224697
+  ],
+  "Arumuganeri": [
+   "Tamil Nadu",
+   "Thoothukkudi",
+   8.5688,
+   78.09091,
+   1278343
+  ],
+  "Aruppukkottai": [
+   "Tamil Nadu",
+   "Virudhunagar",
+   9.5096,
+   78.09588,
+   1278340
+  ],
+  "Asansol": [
+   "West Bengal",
+   "Paschim Bardhaman",
+   23.68333,
+   86.98333,
+   1278314
+  ],
+  "Ashoknagar": [
+   "Madhya Pradesh",
+   "Ashoknagar",
+   24.57578,
+   77.73123,
+   1278297
+  ],
+  "Ashoknagar Kalyangarh": [
+   "West Bengal",
+   "North 24 Parganas",
+   22.86416,
+   88.63701,
+   7302861
+  ],
+  "Attimarappatti": [
+   "Tamil Nadu",
+   "Thoothukkudi",
+   8.73988,
+   78.10534,
+   11676044
+  ],
+  "Attur": [
+   "Tamil Nadu",
+   "Salem",
+   11.59414,
+   78.60143,
+   1278173
+  ],
+  "Aurangabad": [
+   "Maharashtra",
+   "Aurangabad",
+   19.87757,
+   75.34226,
+   1278149
+  ],
+  "Avadi": [
+   "Tamil Nadu",
+   "Thiruvallur",
+   13.1147,
+   80.10981,
+   1278130
+  ],
+  "Avalepalli": [
+   "Tamil Nadu",
+   "Krishnagiri",
+   12.77137,
+   77.85941,
+   11333814
+  ],
+  "Avaniyapuram": [
+   "Tamil Nadu",
+   "Madurai",
+   9.88179,
+   78.11255,
+   11664565
+  ],
+  "Avinashi": [
+   "Tamil Nadu",
+   "Tiruppur",
+   11.19297,
+   77.26865,
+   1278124
+  ],
+  "Ayakudi": [
+   "Tamil Nadu",
+   "Dindigul",
+   10.44992,
+   77.55198,
+   1278100
+  ],
+  "Ayikudi": [
+   "Tamil Nadu",
+   "Tenkasi district",
+   9.00322,
+   77.34494,
+   11680754
+  ],
+  "Ayyalur": [
+   "Tamil Nadu",
+   "Dindigul",
+   10.48185,
+   78.15639,
+   11186287
+  ],
+  "Ayyampettai": [
+   "Tamil Nadu",
+   "Thanjavur",
+   10.90141,
+   79.17984,
+   1278090
+  ],
+  "Azamgarh": [
+   "Uttar Pradesh",
+   "Azamgarh",
+   26.06832,
+   83.18358,
+   1278083
+  ],
+  "Badlapur": [
+   "Maharashtra",
+   "Thane",
+   19.15516,
+   73.26553,
+   1277976
+  ],
+  "Bagaha": [
+   "Bihar",
+   "Pashchim Champaran",
+   27.09918,
+   84.09003,
+   1277939
+  ],
+  "Bagalkot": [
+   "Karnataka",
+   "Bagalkot",
+   16.18673,
+   75.69614,
+   1277936
+  ],
+  "Bahadurgarh": [
+   "Haryana",
+   "Jhajjar",
+   28.69287,
+   76.93555,
+   1277835
+  ],
+  "Baharampur": [
+   "West Bengal",
+   "Murshidabad",
+   24.10473,
+   88.25155,
+   1277820
+  ],
+  "Bahraigh": [
+   "Uttar Pradesh",
+   "Bahraich",
+   27.57429,
+   81.59474,
+   1277799
+  ],
+  "Baidyabati": [
+   "West Bengal",
+   "Hugli",
+   22.78498,
+   88.32586,
+   1277780
+  ],
+  "Balaghat": [
+   "Madhya Pradesh",
+   "Balaghat",
+   21.8156,
+   80.18845,
+   1277661
+  ],
+  "Balakrishnapuram": [
+   "Tamil Nadu",
+   "Dindigul",
+   10.35909,
+   78.00261,
+   13494714
+  ],
+  "Balangir": [
+   "Odisha",
+   "Balangir",
+   20.70419,
+   83.49029,
+   1277643
+  ],
+  "Balasore": [
+   "Odisha",
+   "Baleshwar",
+   21.49266,
+   86.93348,
+   1277599
+  ],
+  "Bali": [
+   "West Bengal",
+   "Haora",
+   22.64859,
+   88.34115,
+   1277539
+  ],
+  "Ballari": [
+   "Karnataka",
+   "Ballari",
+   15.14205,
+   76.92398,
+   1276509
+  ],
+  "Ballarpur": [
+   "Maharashtra",
+   "Chandrapur",
+   19.84696,
+   79.34578,
+   1277557
+  ],
+  "Balurghat": [
+   "West Bengal",
+   "Dakshin Dinajpur",
+   25.22099,
+   88.77732,
+   1277508
+  ],
+  "Banda": [
+   "Uttar Pradesh",
+   "District Banda",
+   25.47758,
+   80.33491,
+   1277397
+  ],
+  "Bangaon": [
+   "West Bengal",
+   "North 24 Parganas",
+   23.04553,
+   88.83084,
+   1277324
+  ],
+  "Bankura": [
+   "West Bengal",
+   "Bankura",
+   23.23241,
+   87.0716,
+   1277264
+  ],
+  "Bansbaria": [
+   "West Bengal",
+   "Hugli",
+   22.95387,
+   88.40098,
+   1277240
+  ],
+  "Banswara": [
+   "Rajasthan",
+   "Banswara District",
+   23.54109,
+   74.4425,
+   1277214
+  ],
+  "Barakpur": [
+   "West Bengal",
+   "North 24 Parganas",
+   22.76602,
+   88.36336,
+   1277100
+  ],
+  "Baran": [
+   "Rajasthan",
+   "Baran",
+   25.1,
+   76.51667,
+   1277084
+  ],
+  "Baranagar": [
+   "West Bengal",
+   "North 24 Parganas",
+   22.64132,
+   88.37727,
+   1277082
+  ],
+  "Barasat": [
+   "West Bengal",
+   "North 24 Parganas",
+   22.72154,
+   88.48198,
+   1277065
+  ],
+  "Baraut": [
+   "Uttar Pradesh",
+   "Baghpat",
+   29.10199,
+   77.26334,
+   1277044
+  ],
+  "Barddhaman": [
+   "West Bengal",
+   "Purba Bardhaman",
+   23.25572,
+   87.85691,
+   1277029
+  ],
+  "Bareilly": [
+   "Uttar Pradesh",
+   "Bareilly",
+   28.36678,
+   79.43167,
+   1277013
+  ],
+  "Bargarh": [
+   "Odisha",
+   "Baragarh",
+   21.33348,
+   83.61905,
+   1276988
+  ],
+  "Bargur": [
+   "Tamil Nadu",
+   "Krishnagiri",
+   12.54288,
+   78.35735,
+   1276978
+  ],
+  "Baripada": [
+   "Odisha",
+   "Mayurbhanj",
+   21.93458,
+   86.72852,
+   1276942
+  ],
+  "Barmer": [
+   "Rajasthan",
+   "Barmer District",
+   25.74572,
+   71.39211,
+   1276901
+  ],
+  "Barnala": [
+   "Punjab",
+   "Barnala",
+   30.37451,
+   75.5487,
+   1276895
+  ],
+  "Barshi": [
+   "Maharashtra",
+   "Solapur",
+   18.23454,
+   75.69275,
+   1276856
+  ],
+  "Baruni": [
+   "Bihar",
+   "Begusarai",
+   25.47509,
+   85.96813,
+   1276829
+  ],
+  "Basirhat City": [
+   "West Bengal",
+   "North 24 Parganas",
+   22.66142,
+   88.85477,
+   1276759
+  ],
+  "Basti": [
+   "Uttar Pradesh",
+   "Basti",
+   26.78817,
+   82.71617,
+   1276736
+  ],
+  "Batala": [
+   "Punjab",
+   "Gurdaspur",
+   31.80921,
+   75.20294,
+   1276720
+  ],
+  "Bathinda": [
+   "Punjab",
+   "Bathinda",
+   30.20747,
+   74.93893,
+   1276070
+  ],
+  "Beawar": [
+   "Rajasthan",
+   "Ajmer",
+   26.10119,
+   74.32028,
+   1276634
+  ],
+  "Beed": [
+   "Maharashtra",
+   "Bid",
+   18.98921,
+   75.75634,
+   1275539
+  ],
+  "Begusarai": [
+   "Bihar",
+   "Begusarai",
+   25.41853,
+   86.13389,
+   1276609
+  ],
+  "Belagavi": [
+   "Karnataka",
+   "Belgaum",
+   15.85212,
+   74.50447,
+   1276533
+  ],
+  "Bengaluru": [
+   "Karnataka",
+   "Bangalore Urban",
+   12.97194,
+   77.59369,
+   1277333
+  ],
+  "Bettiah": [
+   "Bihar",
+   "Pashchim Champaran",
+   26.80229,
+   84.50311,
+   1276393
+  ],
+  "Betul": [
+   "Madhya Pradesh",
+   "Betul",
+   21.90056,
+   77.90229,
+   1276389
+  ],
+  "Bhadrak": [
+   "Odisha",
+   "Bhadrak",
+   21.05447,
+   86.5156,
+   1276325
+  ],
+  "Bhadravati": [
+   "Karnataka",
+   "Shimoga",
+   13.84846,
+   75.70502,
+   1276321
+  ],
+  "Bhadreswar": [
+   "West Bengal",
+   "Hugli",
+   22.82449,
+   88.33841,
+   1276320
+  ],
+  "Bhagalpur": [
+   "Bihar",
+   "Bhagalpur",
+   25.24446,
+   86.97183,
+   1276300
+  ],
+  "Bhalswa Jahangirpur": [
+   "Delhi",
+   "North Delhi",
+   28.73558,
+   77.16682,
+   10263167
+  ],
+  "Bhandara": [
+   "Maharashtra",
+   "Bhandara",
+   21.16817,
+   79.64885,
+   1276191
+  ],
+  "Bharatpur": [
+   "Rajasthan",
+   "Bharatpur",
+   27.21731,
+   77.49009,
+   1276128
+  ],
+  "Bharuch": [
+   "Gujarat",
+   "Bharuch",
+   21.69482,
+   72.9805,
+   1276100
+  ],
+  "Bhatpara": [
+   "West Bengal",
+   "North 24 Parganas",
+   22.86643,
+   88.40113,
+   1276058
+  ],
+  "Bhavani": [
+   "Tamil Nadu",
+   "Erode",
+   11.44553,
+   77.68215,
+   1276037
+  ],
+  "Bhavnagar": [
+   "Gujarat",
+   "Bhavnagar",
+   21.76287,
+   72.15331,
+   1276032
+  ],
+  "Bhayandar": [
+   "Maharashtra",
+   "Thane",
+   19.30157,
+   72.85107,
+   1276014
+  ],
+  "Bhetia": [
+   "Jharkhand",
+   "Saraikela",
+   22.79321,
+   86.14098,
+   1275984
+  ],
+  "Bhikshandarkovil": [
+   "Tamil Nadu",
+   "Tiruchirappalli",
+   10.88266,
+   78.70456,
+   11661831
+  ],
+  "Bhilai": [
+   "Chhattisgarh",
+   "Durg",
+   21.20919,
+   81.4285,
+   1275971
+  ],
+  "Bhilai Charoda": [
+   "Chhattisgarh",
+   "Durg",
+   21.22305,
+   81.45609,
+   13156961
+  ],
+  "Bhilwara": [
+   "Rajasthan",
+   "Bhilwara District",
+   25.34707,
+   74.64081,
+   1275960
+  ],
+  "Bhimavaram": [
+   "Andhra Pradesh",
+   "West Godavari",
+   16.54078,
+   81.52322,
+   1275947
+  ],
+  "Bhind": [
+   "Madhya Pradesh",
+   "Bhind",
+   26.56671,
+   78.78728,
+   1275926
+  ],
+  "Bhiwadi": [
+   "Rajasthan",
+   "Alwar",
+   28.21024,
+   76.86056,
+   7279747
+  ],
+  "Bhiwandi": [
+   "Maharashtra",
+   "Thane",
+   19.30023,
+   73.05881,
+   1275901
+  ],
+  "Bhiwani": [
+   "Haryana",
+   "Bhiwani",
+   28.79304,
+   76.13968,
+   1275899
+  ],
+  "Bhopal": [
+   "Madhya Pradesh",
+   "Bhopal",
+   23.25469,
+   77.40289,
+   1275841
+  ],
+  "Bhubaneswar": [
+   "Odisha",
+   "Khordha",
+   20.27241,
+   85.83385,
+   1275817
+  ],
+  "Bhuj": [
+   "Gujarat",
+   "Kutch",
+   23.25397,
+   69.66928,
+   1275812
+  ],
+  "Bhusawal": [
+   "Maharashtra",
+   "Jalgaon",
+   21.04365,
+   75.78506,
+   1275778
+  ],
+  "Bidar": [
+   "Karnataka",
+   "Bidar",
+   17.90802,
+   77.51524,
+   1275738
+  ],
+  "Bihar Sharif": [
+   "Bihar",
+   "Nalanda",
+   25.20084,
+   85.52389,
+   1275716
+  ],
+  "Bijnor": [
+   "Uttar Pradesh",
+   "Bijnor",
+   29.373,
+   78.13636,
+   1275679
+  ],
+  "Bikaner": [
+   "Rajasthan",
+   "Bikaner District",
+   28.01762,
+   73.31495,
+   1275665
+  ],
+  "Bilaspur": [
+   "Chhattisgarh",
+   "Bilaspur",
+   22.08005,
+   82.15543,
+   1275637
+  ],
+  "Bilimora": [
+   "Gujarat",
+   "Navsari",
+   20.76957,
+   72.96134,
+   1275610
+  ],
+  "Birgaon": [
+   "Chhattisgarh",
+   "Raipur",
+   21.30758,
+   81.62793,
+   10448053
+  ],
+  "Bodinayakkanur": [
+   "Tamil Nadu",
+   "Theni",
+   10.01171,
+   77.34976,
+   1275388
+  ],
+  "Bokaro": [
+   "Jharkhand",
+   "Bokaro",
+   23.66934,
+   86.15161,
+   1275362
+  ],
+  "Boothapandi": [
+   "Tamil Nadu",
+   "Kanniyakumari",
+   8.26586,
+   77.44606,
+   1275775
+  ],
+  "Borivli": [
+   "Maharashtra",
+   "Mumbai Suburban",
+   19.23496,
+   72.85976,
+   1275248
+  ],
+  "Botad": [
+   "Gujarat",
+   "Botad",
+   22.16917,
+   71.66671,
+   1275218
+  ],
+  "Boyampalaiyam": [
+   "Tamil Nadu",
+   "Tiruppur",
+   11.14875,
+   77.35368,
+   11520198
+  ],
+  "Brahmana Periya Agraharam": [
+   "Tamil Nadu",
+   "Erode",
+   11.36904,
+   77.70633,
+   11522310
+  ],
+  "Brahmapur": [
+   "Odisha",
+   "Ganjam",
+   19.31151,
+   84.7929,
+   1275198
+  ],
+  "Brajarajnagar": [
+   "Odisha",
+   "Jharsuguda District",
+   21.81667,
+   83.91667,
+   1275194
+  ],
+  "Budaun": [
+   "Uttar Pradesh",
+   "Budaun",
+   28.03811,
+   79.12668,
+   1275163
+  ],
+  "Bulandshahr": [
+   "Uttar Pradesh",
+   "Bulandshahr",
+   28.40392,
+   77.85773,
+   1275120
+  ],
+  "Bundi": [
+   "Rajasthan",
+   "Bundi District",
+   25.43855,
+   75.63735,
+   1275103
+  ],
+  "Burari": [
+   "Delhi",
+   "Central Delhi",
+   28.7557,
+   77.19941,
+   10261509
+  ],
+  "Burhanpur": [
+   "Madhya Pradesh",
+   "Burhanpur",
+   21.30868,
+   76.23026,
+   1275068
+  ],
+  "Buxar": [
+   "Bihar",
+   "Buxar",
+   25.57548,
+   83.98043,
+   1275019
+  ],
+  "Chalisgaon": [
+   "Maharashtra",
+   "Jalgaon",
+   20.45781,
+   75.01596,
+   1274868
+  ],
+  "Chanda": [
+   "Maharashtra",
+   "Chandrapur",
+   19.95076,
+   79.29523,
+   1274693
+  ],
+  "Chandannagar": [
+   "West Bengal",
+   "Hugli",
+   22.86225,
+   88.36796,
+   1274784
+  ],
+  "Chandigarh": [
+   "Chandigarh",
+   "Chandigarh",
+   30.73629,
+   76.7884,
+   1274746
+  ],
+  "Chanduasi": [
+   "Uttar Pradesh",
+   "Sambhal",
+   28.45178,
+   78.78277,
+   1274767
+  ],
+  "Chapra": [
+   "Bihar",
+   "Saran",
+   25.78031,
+   84.74709,
+   1274353
+  ],
+  "Chas": [
+   "Jharkhand",
+   "Bokaro",
+   23.63556,
+   86.16712,
+   1274553
+  ],
+  "Chengalpattu": [
+   "Tamil Nadu",
+   "Chengalpattu district",
+   12.69184,
+   79.97661,
+   1274430
+  ],
+  "Chengam": [
+   "Tamil Nadu",
+   "Tiruvannamalai",
+   12.30889,
+   78.79137,
+   1274429
+  ],
+  "Chennai": [
+   "Tamil Nadu",
+   "Chennai",
+   13.08784,
+   80.27847,
+   1264527
+  ],
+  "Chennimalai": [
+   "Tamil Nadu",
+   "Erode",
+   11.16378,
+   77.60388,
+   1274422
+  ],
+  "Cheranmahadevi": [
+   "Tamil Nadu",
+   "Tirunelveli Kattabo",
+   8.67547,
+   77.56957,
+   1274414
+  ],
+  "Chetput": [
+   "Tamil Nadu",
+   "Tiruvannamalai",
+   12.46399,
+   79.3484,
+   1274393
+  ],
+  "Chettinayakkanpatti": [
+   "Tamil Nadu",
+   "Dindigul",
+   10.39399,
+   77.9754,
+   11677688
+  ],
+  "Chettipalaiyam": [
+   "Tamil Nadu",
+   "Tiruppur",
+   11.16669,
+   77.33502,
+   11520182
+  ],
+  "Cheyyar": [
+   "Tamil Nadu",
+   "Tiruvannamalai",
+   12.66052,
+   79.54308,
+   1254322
+  ],
+  "Chhatarpur": [
+   "Madhya Pradesh",
+   "Chhatarpur",
+   24.9177,
+   79.58871,
+   1274337
+  ],
+  "Chhindwara": [
+   "Madhya Pradesh",
+   "Chhindwara",
+   22.05697,
+   78.93958,
+   1274304
+  ],
+  "Chidambaram": [
+   "Tamil Nadu",
+   "Cuddalore",
+   11.39933,
+   79.69144,
+   1274256
+  ],
+  "Chikmagalur": [
+   "Karnataka",
+   "Chikmagalur",
+   13.32231,
+   75.774,
+   1274220
+  ],
+  "Chilakalurupet": [
+   "Andhra Pradesh",
+   "Palnadu",
+   16.08987,
+   80.16705,
+   1274213
+  ],
+  "Chilla Soroda Bangar": [
+   "Delhi",
+   "East Delhi",
+   28.59572,
+   77.30189,
+   10265161
+  ],
+  "Chinna Andankovil": [
+   "Tamil Nadu",
+   "Karur",
+   10.9511,
+   78.0681,
+   11657280
+  ],
+  "Chinna Salem": [
+   "Tamil Nadu",
+   "Kallakurichi district",
+   11.63422,
+   78.87412,
+   1274146
+  ],
+  "Chinnalapatti": [
+   "Tamil Nadu",
+   "Dindigul",
+   10.28481,
+   77.92332,
+   11184821
+  ],
+  "Chinnamanur": [
+   "Tamil Nadu",
+   "Theni",
+   9.83999,
+   77.38109,
+   1274151
+  ],
+  "Chinnavadampatti": [
+   "Tamil Nadu",
+   "Coimbatore",
+   11.06149,
+   76.98377,
+   11461739
+  ],
+  "Chirala": [
+   "Andhra Pradesh",
+   "Bapatla",
+   15.82385,
+   80.35219,
+   1274106
+  ],
+  "Chirmiri": [
+   "Chhattisgarh",
+   "Manendragarh Chirimiri Bharatpur",
+   23.19073,
+   82.35314,
+   12495083
+  ],
+  "Chitradurga": [
+   "Karnataka",
+   "Chitradurga",
+   14.22262,
+   76.40038,
+   1274056
+  ],
+  "Chittoor": [
+   "Andhra Pradesh",
+   "Chittoor",
+   13.21055,
+   79.0956,
+   1274033
+  ],
+  "Chittorgarh": [
+   "Rajasthan",
+   "Chittaurgarh",
+   24.88963,
+   74.62403,
+   1274040
+  ],
+  "Chokkanathapuram": [
+   "Tamil Nadu",
+   "Theni",
+   9.99207,
+   77.35657,
+   11680409
+  ],
+  "Churu": [
+   "Rajasthan",
+   "Churu District",
+   28.30415,
+   74.96718,
+   1273892
+  ],
+  "Closepet": [
+   "Karnataka",
+   "Ramanagara",
+   12.72181,
+   77.28149,
+   1258744
+  ],
+  "Coimbatore": [
+   "Tamil Nadu",
+   "Coimbatore",
+   11.00555,
+   76.96612,
+   1273865
+  ],
+  "Colachel": [
+   "Tamil Nadu",
+   "Kanniyakumari",
+   8.17938,
+   77.25818,
+   1266322
+  ],
+  "Contai": [
+   "West Bengal",
+   "Purba Medinipur",
+   21.77985,
+   87.74892,
+   1344069
+  ],
+  "Coonoor": [
+   "Tamil Nadu",
+   "Nilgiris",
+   11.34979,
+   76.79375,
+   1273833
+  ],
+  "Cuddalore": [
+   "Tamil Nadu",
+   "Cuddalore",
+   11.75617,
+   79.76693,
+   1273802
+  ],
+  "Cumbum": [
+   "Tamil Nadu",
+   "Theni",
+   9.73647,
+   77.2847,
+   1268246
+  ],
+  "Cuttack": [
+   "Odisha",
+   "Cuttack",
+   20.46497,
+   85.87927,
+   1273780
+  ],
+  "Dalupura": [
+   "Delhi",
+   "East Delhi",
+   28.6057,
+   77.31901,
+   10265162
+  ],
+  "Dam Dam": [
+   "West Bengal",
+   "North 24 Parganas",
+   22.63341,
+   88.42286,
+   1272243
+  ],
+  "Damoh": [
+   "Madhya Pradesh",
+   "Damoh",
+   23.83312,
+   79.4419,
+   1273587
+  ],
+  "Darasuram": [
+   "Tamil Nadu",
+   "Thanjavur",
+   10.9499,
+   79.35607,
+   11604574
+  ],
+  "Darbhanga": [
+   "Bihar",
+   "Darbhanga",
+   26.15216,
+   85.89707,
+   1273491
+  ],
+  "Darjiling": [
+   "West Bengal",
+   "Darjeeling",
+   27.03333,
+   88.26667,
+   1273467
+  ],
+  "Datia": [
+   "Madhya Pradesh",
+   "Datia",
+   25.67312,
+   78.45908,
+   1273403
+  ],
+  "Dausa": [
+   "Rajasthan",
+   "Dausa",
+   26.89,
+   76.33584,
+   1273369
+  ],
+  "Davangere": [
+   "Karnataka",
+   "Davanagere",
+   14.46693,
+   75.92694,
+   1273368
+  ],
+  "Deesa": [
+   "Gujarat",
+   "Banas Kantha",
+   24.25612,
+   72.17928,
+   1272513
+  ],
+  "Dehradun": [
+   "Uttarakhand",
+   "Dehradun",
+   30.32443,
+   78.03392,
+   1273313
+  ],
+  "Delhi": [
+   "Delhi",
+   null,
+   28.65195,
+   77.23149,
+   1273294
+  ],
+  "Delhi Cantonment": [
+   "Delhi",
+   "New Delhi",
+   28.6,
+   77.13333,
+   1273292
+  ],
+  "Denkanikota": [
+   "Tamil Nadu",
+   "Krishnagiri",
+   12.5301,
+   77.78887,
+   1273272
+  ],
+  "Deoband": [
+   "Uttar Pradesh",
+   "District Saharanpur",
+   29.69505,
+   77.67964,
+   1273265
+  ],
+  "Deoghar": [
+   "Jharkhand",
+   "Deogarh",
+   24.48983,
+   86.69902,
+   1273241
+  ],
+  "Deoli": [
+   "Delhi",
+   "South Delhi",
+   28.50254,
+   77.23117,
+   10263232
+  ],
+  "Deoria": [
+   "Uttar Pradesh",
+   "Deoria",
+   26.50167,
+   83.77936,
+   1273193
+  ],
+  "Devadanapatti": [
+   "Tamil Nadu",
+   "Theni",
+   10.14673,
+   77.6439,
+   1273132
+  ],
+  "Devakottai": [
+   "Tamil Nadu",
+   "Sivaganga",
+   9.94704,
+   78.8233,
+   1273128
+  ],
+  "Devarshola": [
+   "Tamil Nadu",
+   "Nilgiris",
+   11.54366,
+   76.44037,
+   11453083
+  ],
+  "Dewas": [
+   "Madhya Pradesh",
+   "Dewas",
+   22.96585,
+   76.05526,
+   1273066
+  ],
+  "Dhamtari": [
+   "Chhattisgarh",
+   "Dhamtari",
+   20.70718,
+   81.54874,
+   1272997
+  ],
+  "Dhanbad": [
+   "Jharkhand",
+   "Dhanbad",
+   23.79759,
+   86.42992,
+   1272979
+  ],
+  "Dhar": [
+   "Madhya Pradesh",
+   "Dhar",
+   22.59373,
+   75.29774,
+   1272892
+  ],
+  "Dharapuram": [
+   "Tamil Nadu",
+   "Tiruppur",
+   10.73828,
+   77.53223,
+   1272873
+  ],
+  "Dharashiv": [
+   "Maharashtra",
+   "Osmanabad",
+   18.18158,
+   76.03889,
+   1261012
+  ],
+  "Dharavi": [
+   "Maharashtra",
+   "Mumbai",
+   19.05,
+   72.86667,
+   1272866
+  ],
+  "Dharmapuram": [
+   "Tamil Nadu",
+   "Kanniyakumari",
+   8.12027,
+   77.38904,
+   11655802
+  ],
+  "Dharmapuri": [
+   "Tamil Nadu",
+   "Dharmapuri",
+   12.1277,
+   78.15794,
+   1272847
+  ],
+  "Dharmavaram": [
+   "Andhra Pradesh",
+   "Sri Sathya Sai",
+   14.41435,
+   77.72035,
+   1272842
+  ],
+  "Dhaulpur": [
+   "Rajasthan",
+   "Dhaulpur",
+   26.69286,
+   77.87968,
+   1272805
+  ],
+  "Dholka": [
+   "Gujarat",
+   "Ahmadabad",
+   22.72732,
+   72.44128,
+   1272733
+  ],
+  "Dhoraji": [
+   "Gujarat",
+   "Rajkot",
+   21.73359,
+   70.45004,
+   1272720
+  ],
+  "Dhule": [
+   "Maharashtra",
+   "Dhule",
+   20.9013,
+   74.77737,
+   1272691
+  ],
+  "Dibrugarh": [
+   "Assam",
+   "Dibrugarh",
+   27.47989,
+   94.90837,
+   1272648
+  ],
+  "Dimapur": [
+   "Nagaland",
+   "Dimapur",
+   25.91174,
+   93.7217,
+   1272552
+  ],
+  "Dinapore": [
+   "Bihar",
+   "Patna",
+   25.63705,
+   85.04794,
+   1273581
+  ],
+  "Dinapur Nizamat": [
+   "Bihar",
+   "Patna",
+   25.63847,
+   85.05118,
+   13156932
+  ],
+  "Dindigul": [
+   "Tamil Nadu",
+   "Dindigul",
+   10.36896,
+   77.98036,
+   1272543
+  ],
+  "Doddaballapura": [
+   "Karnataka",
+   "Bangalore Rural",
+   13.29452,
+   77.53777,
+   1272473
+  ],
+  "Dohad": [
+   "Gujarat",
+   "Dohad",
+   22.83283,
+   74.25986,
+   1273687
+  ],
+  "Dombivali": [
+   "Maharashtra",
+   "Thane",
+   19.21667,
+   73.08333,
+   1272423
+  ],
+  "Durg": [
+   "Chhattisgarh",
+   "Durg",
+   21.19147,
+   81.27619,
+   1272181
+  ],
+  "Durgapur": [
+   "West Bengal",
+   "Paschim Bardhaman",
+   23.51583,
+   87.30801,
+   1272175
+  ],
+  "Edaicode": [
+   "Tamil Nadu",
+   "Kanniyakumari",
+   8.38251,
+   77.19834,
+   13494712
+  ],
+  "Elandakuttai": [
+   "Tamil Nadu",
+   "Namakkal",
+   11.40598,
+   77.77501,
+   11556871
+  ],
+  "Ellakkudi": [
+   "Tamil Nadu",
+   "Tiruchirappalli",
+   10.80603,
+   78.75031,
+   11663358
+  ],
+  "Elumalai": [
+   "Tamil Nadu",
+   "Madurai",
+   9.86501,
+   77.69923,
+   1272053
+  ],
+  "Eluru": [
+   "Andhra Pradesh",
+   "Eluru",
+   16.71311,
+   81.10437,
+   1272051
+  ],
+  "Emmiganur": [
+   "Andhra Pradesh",
+   "Kurnool",
+   15.77203,
+   77.48345,
+   1272045
+  ],
+  "Erode": [
+   "Tamil Nadu",
+   "Erode",
+   11.3428,
+   77.72741,
+   1272013
+  ],
+  "Eruvadi": [
+   "Tamil Nadu",
+   "Tirunelveli Kattabo",
+   8.44393,
+   77.60441,
+   11656566
+  ],
+  "Etah": [
+   "Uttar Pradesh",
+   "Etah District",
+   27.55879,
+   78.65692,
+   1271992
+  ],
+  "Etawah": [
+   "Uttar Pradesh",
+   "District Etawah",
+   26.77615,
+   79.02133,
+   1271987
+  ],
+  "Ezhudesam": [
+   "Tamil Nadu",
+   "Kanniyakumari",
+   8.26512,
+   77.14212,
+   13494711
+  ],
+  "Faridabad": [
+   "Haryana",
+   "Faridabad District",
+   28.41124,
+   77.31316,
+   1271951
+  ],
+  "Faridkot": [
+   "Punjab",
+   "Faridkot",
+   30.67399,
+   74.75579,
+   1271949
+  ],
+  "Farrukhabad": [
+   "Uttar Pradesh",
+   "Ferrukhabad",
+   27.39134,
+   79.5793,
+   1271942
+  ],
+  "Fatehpur": [
+   "Uttar Pradesh",
+   "Fatehpur",
+   25.92774,
+   80.81266,
+   1271912
+  ],
+  "Firozabad": [
+   "Uttar Pradesh",
+   "Firozabad",
+   27.15092,
+   78.39781,
+   1271885
+  ],
+  "Firozpur": [
+   "Punjab",
+   "Firozpur",
+   30.92574,
+   74.61311,
+   1271883
+  ],
+  "Fyzabad": [
+   "Uttar Pradesh",
+   "Ayodhya",
+   26.77549,
+   82.15018,
+   1271976
+  ],
+  "Gadag": [
+   "Karnataka",
+   "Gadag",
+   15.42977,
+   75.62971,
+   1271850
+  ],
+  "Gadag-Betageri": [
+   "Karnataka",
+   "Gadag",
+   15.4167,
+   75.6167,
+   8740017
+  ],
+  "Gajuwaka": [
+   "Andhra Pradesh",
+   "Visakhapatnam",
+   17.7,
+   83.21667,
+   7302833
+  ],
+  "Gandhidham": [
+   "Gujarat",
+   "Kutch",
+   23.08333,
+   70.13333,
+   1271717
+  ],
+  "Gandhinagar": [
+   "Gujarat",
+   "Gandhinagar",
+   23.21667,
+   72.68333,
+   1271715
+  ],
+  "Gangapur": [
+   "Rajasthan",
+   "Sawai Madhopur",
+   26.47249,
+   76.71744,
+   1271675
+  ],
+  "Gangavati": [
+   "Karnataka",
+   "Koppal",
+   15.4313,
+   76.52933,
+   1271662
+  ],
+  "Gangtok": [
+   "Sikkim",
+   "Gangtok",
+   27.32574,
+   88.61216,
+   1271631
+  ],
+  "Gauriganj": [
+   "Uttar Pradesh",
+   "Amethi",
+   26.20809,
+   81.69294,
+   1271458
+  ],
+  "Gaya": [
+   "Bihar",
+   "Gaya",
+   24.79686,
+   85.00385,
+   1271439
+  ],
+  "Gharroli": [
+   "Delhi",
+   "East Delhi",
+   28.6167,
+   77.33207,
+   10265220
+  ],
+  "Ghaziabad": [
+   "Uttar Pradesh",
+   "Ghaziabad",
+   28.66535,
+   77.43915,
+   1271308
+  ],
+  "Ghazipur": [
+   "Uttar Pradesh",
+   "Ghazipur",
+   25.58333,
+   83.58526,
+   1271306
+  ],
+  "Gingee": [
+   "Tamil Nadu",
+   "Villupuram",
+   12.25282,
+   79.41727,
+   1271199
+  ],
+  "Giridih": [
+   "Jharkhand",
+   "Giridih",
+   24.18622,
+   86.30875,
+   1271175
+  ],
+  "Gobichettipalayam": [
+   "Tamil Nadu",
+   "Erode",
+   11.45496,
+   77.4422,
+   1270947
+  ],
+  "Gobindgarh": [
+   "Punjab",
+   "Fatehgarh Sahib",
+   30.67089,
+   76.30192,
+   10733738
+  ],
+  "Godhra": [
+   "Gujarat",
+   "Panch Mahals",
+   22.77547,
+   73.61488,
+   1271107
+  ],
+  "Gokalpur": [
+   "Delhi",
+   "North East Delhi",
+   28.7029,
+   77.28961,
+   10265070
+  ],
+  "Gonda City": [
+   "Uttar Pradesh",
+   "Gonda",
+   27.13181,
+   81.95332,
+   1270996
+  ],
+  "Gondal": [
+   "Gujarat",
+   "Rajkot",
+   21.96074,
+   70.80255,
+   1270994
+  ],
+  "Gondia": [
+   "Maharashtra",
+   "Gondiya",
+   21.46026,
+   80.19205,
+   1270990
+  ],
+  "Gorakhpur": [
+   "Uttar Pradesh",
+   "Gorakhpur",
+   26.76628,
+   83.36889,
+   1270927
+  ],
+  "Greater Noida": [
+   "Uttar Pradesh",
+   "Gautam Buddha Nagar",
+   28.49615,
+   77.53601,
+   6954929
+  ],
+  "Gudalur": [
+   "Tamil Nadu",
+   "Nilgiris",
+   11.52073,
+   76.48141,
+   1270819
+  ],
+  "Gudivada": [
+   "Andhra Pradesh",
+   "Krishna",
+   16.43547,
+   80.99555,
+   1270801
+  ],
+  "Gudiyatham": [
+   "Tamil Nadu",
+   "Vellore",
+   12.94601,
+   78.87377,
+   1270800
+  ],
+  "Guduvancheri": [
+   "Tamil Nadu",
+   "Chengalpattu district",
+   12.84519,
+   80.06055,
+   1270787
+  ],
+  "Gummidipundi": [
+   "Tamil Nadu",
+   "Thiruvallur",
+   13.40765,
+   80.10879,
+   1270718
+  ],
+  "Guna": [
+   "Madhya Pradesh",
+   "Guna",
+   24.64691,
+   77.3113,
+   1270711
+  ],
+  "Gundupalaiyam": [
+   "Puducherry",
+   "Puducherry",
+   11.94096,
+   79.80294,
+   11679708
+  ],
+  "Guntakal": [
+   "Andhra Pradesh",
+   "Anantapur",
+   15.17112,
+   77.36244,
+   1270670
+  ],
+  "Guntur": [
+   "Andhra Pradesh",
+   "Guntur",
+   16.29974,
+   80.45729,
+   1270668
+  ],
+  "Gurugram": [
+   "Haryana",
+   "Gurugram district",
+   28.4601,
+   77.02635,
+   1270642
+  ],
+  "Guwahati": [
+   "Assam",
+   "Kamrup Metropolitan",
+   26.1844,
+   91.7458,
+   1271476
+  ],
+  "Gwalior": [
+   "Madhya Pradesh",
+   "Gwalior",
+   26.22983,
+   78.17337,
+   1270583
+  ],
+  "Gyanpur": [
+   "Uttar Pradesh",
+   "Bhadohi",
+   25.33268,
+   82.46637,
+   1270576
+  ],
+  "Habra": [
+   "West Bengal",
+   "North 24 Parganas",
+   22.84202,
+   88.65606,
+   1270568
+  ],
+  "Hajipur": [
+   "Bihar",
+   "Vaishali",
+   25.68544,
+   85.20981,
+   1270525
+  ],
+  "Haldia": [
+   "West Bengal",
+   "Purba Medinipur",
+   22.06046,
+   88.10975,
+   1344377
+  ],
+  "Haldwani": [
+   "Uttarakhand",
+   "Nainital",
+   29.22254,
+   79.5286,
+   1270498
+  ],
+  "Halisahar": [
+   "West Bengal",
+   "North 24 Parganas",
+   22.93218,
+   88.41859,
+   1270484
+  ],
+  "Hanjishart": [
+   "Jammu and Kashmir",
+   "Baramula",
+   34.39305,
+   74.34029,
+   13734198
+  ],
+  "Hansi": [
+   "Haryana",
+   "Hisar",
+   29.10239,
+   75.96253,
+   1270417
+  ],
+  "Hanumangarh": [
+   "Rajasthan",
+   "Hanumangarh",
+   29.58182,
+   74.32938,
+   1270407
+  ],
+  "Hapur": [
+   "Uttar Pradesh",
+   "Hapur",
+   28.72985,
+   77.78068,
+   1270393
+  ],
+  "Hardoi": [
+   "Uttar Pradesh",
+   "Hardoi",
+   27.39491,
+   80.13165,
+   1270370
+  ],
+  "Haridwar": [
+   "Uttarakhand",
+   "Haridwar",
+   29.94791,
+   78.16025,
+   1270351
+  ],
+  "Harihar": [
+   "Karnataka",
+   "Davanagere",
+   14.51288,
+   75.80716,
+   1270349
+  ],
+  "Harur": [
+   "Tamil Nadu",
+   "Dharmapuri",
+   12.05267,
+   78.48023,
+   1270265
+  ],
+  "Hashtsal": [
+   "Delhi",
+   "West Delhi",
+   28.63406,
+   77.05771,
+   10263066
+  ],
+  "Hassan": [
+   "Karnataka",
+   "Hassan",
+   13.00715,
+   76.0962,
+   1270239
+  ],
+  "Hathras": [
+   "Uttar Pradesh",
+   "Hathras",
+   27.59551,
+   78.05201,
+   1270216
+  ],
+  "Hazaribagh": [
+   "Jharkhand",
+   "Hazaribag",
+   23.99241,
+   85.36162,
+   1270164
+  ],
+  "Himatnagar": [
+   "Gujarat",
+   "Sabarkantha",
+   23.59893,
+   72.96602,
+   1270099
+  ],
+  "Hindaun": [
+   "Rajasthan",
+   "Karauli",
+   26.73411,
+   77.03519,
+   1270090
+  ],
+  "Hindupur": [
+   "Andhra Pradesh",
+   "Sri Sathya Sai",
+   13.82807,
+   77.49143,
+   1270079
+  ],
+  "Hinganghat": [
+   "Maharashtra",
+   "Wardha",
+   20.54875,
+   78.83978,
+   1270077
+  ],
+  "Hingoli": [
+   "Maharashtra",
+   "Hingoli",
+   19.71464,
+   77.14238,
+   1270072
+  ],
+  "Hisar": [
+   "Haryana",
+   "Hisar",
+   29.15394,
+   75.72294,
+   1270022
+  ],
+  "Hosapete": [
+   "Karnataka",
+   "Vijayanagar",
+   15.26954,
+   76.3871,
+   1269935
+  ],
+  "Hoshiarpur": [
+   "Punjab",
+   "Hoshiarpur",
+   31.53723,
+   75.91269,
+   1269937
+  ],
+  "Hosur": [
+   "Tamil Nadu",
+   "Krishnagiri",
+   12.73647,
+   77.83264,
+   1269934
+  ],
+  "Howrah": [
+   "West Bengal",
+   "Haora",
+   22.57688,
+   88.31857,
+   1270396
+  ],
+  "Hubballi": [
+   "Karnataka",
+   "Dharwad",
+   15.34776,
+   75.13378,
+   1269920
+  ],
+  "Hugli": [
+   "West Bengal",
+   "Hugli",
+   22.90877,
+   88.39674,
+   1269910
+  ],
+  "Hyderabad": [
+   "Telangana",
+   "Hyderabad",
+   17.38405,
+   78.45636,
+   1269843
+  ],
+  "Ichalkaranji": [
+   "Maharashtra",
+   "Kolhapur",
+   16.69117,
+   74.46054,
+   1269834
+  ],
+  "Idaiyarpalaiyam": [
+   "Tamil Nadu",
+   "Coimbatore",
+   11.03937,
+   76.92369,
+   11461652
+  ],
+  "Idangansalai": [
+   "Tamil Nadu",
+   "Salem",
+   11.62721,
+   77.98898,
+   11532691
+  ],
+  "Idappadi": [
+   "Tamil Nadu",
+   "Salem",
+   11.58624,
+   77.83891,
+   1269819
+  ],
+  "Ilaiyankudi": [
+   "Tamil Nadu",
+   "Sivaganga",
+   9.62512,
+   78.62434,
+   1269796
+  ],
+  "Imphal": [
+   "Manipur",
+   "Imphal East",
+   24.80805,
+   93.9442,
+   1269771
+  ],
+  "Inam Maniyachi": [
+   "Tamil Nadu",
+   "Thoothukkudi",
+   9.17056,
+   77.85115,
+   13494694
+  ],
+  "Indore": [
+   "Madhya Pradesh",
+   "Indore",
+   22.71792,
+   75.8333,
+   1269743
+  ],
+  "Injambakkam": [
+   "Tamil Nadu",
+   "Chengalpattu district",
+   12.9162,
+   80.2488,
+   9212569
+  ],
+  "Irugur": [
+   "Tamil Nadu",
+   "Coimbatore",
+   11.01782,
+   77.06285,
+   1269690
+  ],
+  "Itarsi": [
+   "Madhya Pradesh",
+   "Narmadapuram district",
+   22.61477,
+   77.76222,
+   1269653
+  ],
+  "Jabalpur": [
+   "Madhya Pradesh",
+   "Jabalpur",
+   23.16697,
+   79.95006,
+   1269633
+  ],
+  "Jagadhri": [
+   "Haryana",
+   "Yamunanagar",
+   30.16719,
+   77.30367,
+   1269605
+  ],
+  "Jagdalpur": [
+   "Chhattisgarh",
+   "Bastar",
+   19.08136,
+   82.02131,
+   1269578
+  ],
+  "Jagtial": [
+   "Telangana",
+   "Jagitial",
+   18.79473,
+   78.91661,
+   1269562
+  ],
+  "Jahanabad": [
+   "Bihar",
+   "Jehanabad",
+   25.21368,
+   84.9871,
+   1269557
+  ],
+  "Jaigaon": [
+   "West Bengal",
+   "Alipurduar",
+   26.84766,
+   89.37558,
+   7284820
+  ],
+  "Jaipur": [
+   "Rajasthan",
+   "Jaipur",
+   26.91962,
+   75.78781,
+   1269515
+  ],
+  "Jajmau": [
+   "Uttar Pradesh",
+   "Kanpur",
+   26.4304,
+   80.4095,
+   10581114
+  ],
+  "Jalakandapuram": [
+   "Tamil Nadu",
+   "Salem",
+   11.69779,
+   77.87298,
+   1269449
+  ],
+  "Jalandhar": [
+   "Punjab",
+   "Jalandhar",
+   31.32556,
+   75.57917,
+   1268782
+  ],
+  "Jalarpet": [
+   "Tamil Nadu",
+   "Tirupattur district",
+   12.57025,
+   78.57318,
+   1268834
+  ],
+  "Jalgaon": [
+   "Maharashtra",
+   "Jalgaon",
+   21.00292,
+   75.56602,
+   1269407
+  ],
+  "Jalladiampet": [
+   "Tamil Nadu",
+   "Chengalpattu district",
+   12.92028,
+   80.20806,
+   13494699
+  ],
+  "Jalna": [
+   "Maharashtra",
+   "Jalna",
+   19.84102,
+   75.88636,
+   1269395
+  ],
+  "Jalpaiguri": [
+   "West Bengal",
+   "Jalpaiguri",
+   26.51667,
+   88.73333,
+   1269388
+  ],
+  "Jamalpur": [
+   "Bihar",
+   "Munger",
+   25.31258,
+   86.48888,
+   1269374
+  ],
+  "Jambai": [
+   "Tamil Nadu",
+   "Erode",
+   11.46775,
+   77.64339,
+   11522068
+  ],
+  "Jammu": [
+   "Jammu and Kashmir",
+   "Jammu",
+   32.73528,
+   74.86167,
+   1269321
+  ],
+  "Jamnagar": [
+   "Gujarat",
+   "Jamnagar",
+   22.47292,
+   70.06673,
+   1269317
+  ],
+  "Jamshedpur": [
+   "Jharkhand",
+   "Purbi Singhbhum",
+   22.80278,
+   86.18545,
+   1269300
+  ],
+  "Jamui": [
+   "Bihar",
+   "Jamui",
+   24.92606,
+   86.22531,
+   1269291
+  ],
+  "Jamuria": [
+   "West Bengal",
+   "Paschim Bardhaman",
+   23.70468,
+   87.07872,
+   1269280
+  ],
+  "Jangipur": [
+   "West Bengal",
+   "Murshidabad",
+   24.47001,
+   88.07659,
+   1269247
+  ],
+  "Jaunpur": [
+   "Uttar Pradesh",
+   "Jaunpur",
+   25.75356,
+   82.68689,
+   1269135
+  ],
+  "Jayamkondacholapuram": [
+   "Tamil Nadu",
+   "Ariyalur",
+   11.21266,
+   79.36369,
+   1269102
+  ],
+  "Jetpur": [
+   "Gujarat",
+   "Rajkot",
+   21.75482,
+   70.62347,
+   1269065
+  ],
+  "Jeypore": [
+   "Odisha",
+   "Koraput",
+   18.8563,
+   82.5716,
+   1269092
+  ],
+  "Jhansi": [
+   "Uttar Pradesh",
+   "Jhansi",
+   25.45887,
+   78.57994,
+   1269006
+  ],
+  "Jharia": [
+   "Jharkhand",
+   "Dhanbad",
+   23.74079,
+   86.41456,
+   1268988
+  ],
+  "Jharsuguda": [
+   "Odisha",
+   "Jharsuguda District",
+   21.85531,
+   84.00698,
+   1268977
+  ],
+  "Jhumri Telaiya": [
+   "Jharkhand",
+   "Kodarma",
+   24.4349,
+   85.52951,
+   1268775
+  ],
+  "Jhunjhunun": [
+   "Rajasthan",
+   "Jhunjhunu District",
+   28.12559,
+   75.39797,
+   1268936
+  ],
+  "Jind": [
+   "Haryana",
+   "Jind",
+   29.31577,
+   76.31502,
+   1268907
+  ],
+  "Jodhpur": [
+   "Rajasthan",
+   "Jodhpur",
+   26.26841,
+   73.00594,
+   1268865
+  ],
+  "Jorhat": [
+   "Assam",
+   "Jorhat",
+   26.75751,
+   94.20306,
+   1268820
+  ],
+  "Jujuvadi": [
+   "Tamil Nadu",
+   "Krishnagiri",
+   12.76794,
+   77.79184,
+   11333755
+  ],
+  "Junagadh": [
+   "Gujarat",
+   "Junagadh",
+   21.51966,
+   70.45981,
+   1268773
+  ],
+  "Kadapa": [
+   "Andhra Pradesh",
+   "YSR district",
+   14.47995,
+   78.82346,
+   1273800
+  ],
+  "Kadayal": [
+   "Tamil Nadu",
+   "Kanniyakumari",
+   8.40834,
+   77.26575,
+   11655500
+  ],
+  "Kadayanallur": [
+   "Tamil Nadu",
+   "Tenkasi district",
+   9.07277,
+   77.34152,
+   1268707
+  ],
+  "Kadi": [
+   "Gujarat",
+   "Mahesana",
+   23.29908,
+   72.33362,
+   1268680
+  ],
+  "Kadiganpalli": [
+   "Tamil Nadu",
+   "Krishnagiri",
+   12.52318,
+   78.2086,
+   11341323
+  ],
+  "Kadiri": [
+   "Andhra Pradesh",
+   "Sri Sathya Sai",
+   14.11168,
+   78.15982,
+   1268673
+  ],
+  "Kaikalapettai": [
+   "Tamil Nadu",
+   "Kancheepuram",
+   13.02194,
+   80.12056,
+   1466019
+  ],
+  "Kairana": [
+   "Uttar Pradesh",
+   "Shamli",
+   29.39541,
+   77.2054,
+   1268601
+  ],
+  "Kaithal": [
+   "Haryana",
+   "Kaithal",
+   29.80153,
+   76.39959,
+   1268593
+  ],
+  "Kakinada": [
+   "Andhra Pradesh",
+   "Kakinada",
+   16.96036,
+   82.23809,
+   1268561
+  ],
+  "Kalaburagi": [
+   "Karnataka",
+   "Gulbarga",
+   17.33583,
+   76.83757,
+   1270752
+  ],
+  "Kalakkadu": [
+   "Tamil Nadu",
+   "Tirunelveli Kattabo",
+   8.5138,
+   77.54944,
+   1268495
+  ],
+  "Kalappatti": [
+   "Tamil Nadu",
+   "Coimbatore",
+   11.07937,
+   77.03709,
+   11488244
+  ],
+  "Kalinjur": [
+   "Tamil Nadu",
+   "Vellore",
+   12.9534,
+   79.13373,
+   13494702
+  ],
+  "Kallakkurichchi": [
+   "Tamil Nadu",
+   "Kallakurichi district",
+   11.7404,
+   78.959,
+   1268376
+  ],
+  "Kallakurichi": [
+   "Tamil Nadu",
+   "Kallakurichi district",
+   11.73379,
+   78.95925,
+   12165956
+  ],
+  "Kallamchavadi": [
+   "Tamil Nadu",
+   "Chengalpattu district",
+   12.95306,
+   80.13083,
+   1465881
+  ],
+  "Kallidaikurichi": [
+   "Tamil Nadu",
+   "Tirunelveli Kattabo",
+   8.68591,
+   77.46592,
+   1268360
+  ],
+  "Kallukuttam": [
+   "Tamil Nadu",
+   "Kanniyakumari",
+   8.18868,
+   77.28781,
+   13494698
+  ],
+  "Kalol": [
+   "Gujarat",
+   "Gandhinagar",
+   23.24656,
+   72.49508,
+   1268338
+  ],
+  "Kalugumalai": [
+   "Tamil Nadu",
+   "Thoothukkudi",
+   9.14941,
+   77.70569,
+   1268310
+  ],
+  "Kalyan": [
+   "Maharashtra",
+   "Thane",
+   19.2437,
+   73.13554,
+   1268295
+  ],
+  "Kalyani": [
+   "West Bengal",
+   "Nadia",
+   22.9757,
+   88.4337,
+   1268293
+  ],
+  "Kamareddi": [
+   "Telangana",
+   "Kamareddy",
+   18.32001,
+   78.34177,
+   1268259
+  ],
+  "Kamarhati": [
+   "West Bengal",
+   "North 24 Parganas",
+   22.67111,
+   88.37472,
+   1268257
+  ],
+  "Kamayakkavundanpatti": [
+   "Tamil Nadu",
+   "Theni",
+   9.73861,
+   77.31999,
+   11680524
+  ],
+  "Kammivapettai": [
+   "Tamil Nadu",
+   "Cuddalore",
+   11.753,
+   79.74567,
+   11678976
+  ],
+  "Kamthi": [
+   "Maharashtra",
+   "Nagpur Division",
+   21.21615,
+   79.1973,
+   1268205
+  ],
+  "Kanayannur": [
+   "Kerala",
+   "Ernakulam",
+   9.96667,
+   76.26667,
+   12501153
+  ],
+  "Kanchipuram": [
+   "Tamil Nadu",
+   "Kancheepuram",
+   12.83515,
+   79.70006,
+   1268159
+  ],
+  "Kanchrapara": [
+   "West Bengal",
+   "Nadia",
+   22.95998,
+   88.42849,
+   1268715
+  ],
+  "Kangayam": [
+   "Tamil Nadu",
+   "Tiruppur",
+   11.00599,
+   77.5609,
+   1268095
+  ],
+  "Kangeyanallur": [
+   "Tamil Nadu",
+   "Vellore",
+   12.95081,
+   79.15062,
+   13494687
+  ],
+  "Kanhangad": [
+   "Kerala",
+   "Kasaragod District",
+   12.30814,
+   75.10632,
+   1268015
+  ],
+  "Kannampalaiyam": [
+   "Tamil Nadu",
+   "Coimbatore",
+   10.99544,
+   77.09904,
+   11557957
+  ],
+  "Kannanendal": [
+   "Tamil Nadu",
+   "Madurai",
+   9.96487,
+   78.14159,
+   11664532
+  ],
+  "Kannankurichchi": [
+   "Tamil Nadu",
+   "Salem",
+   11.69691,
+   78.17941,
+   11682149
+  ],
+  "Kanniyakumari": [
+   "Tamil Nadu",
+   "Kanniyakumari",
+   8.09008,
+   77.53841,
+   1268008
+  ],
+  "Kanpur": [
+   "Uttar Pradesh",
+   "Kanpur",
+   26.46523,
+   80.34975,
+   1267995
+  ],
+  "Kanpur Cantonment": [
+   "Uttar Pradesh",
+   "Kanpur",
+   26.45942,
+   80.37514,
+   13645699
+  ],
+  "Kappiyara": [
+   "Tamil Nadu",
+   "Kanniyakumari",
+   8.24661,
+   77.26171,
+   11655282
+  ],
+  "Kapurthala Town": [
+   "Punjab",
+   "Kapurthala",
+   31.38011,
+   75.38105,
+   1267911
+  ],
+  "Karaikal": [
+   "Puducherry",
+   "Karaikal",
+   10.91667,
+   79.83333,
+   1267887
+  ],
+  "Karaikkudi": [
+   "Tamil Nadu",
+   "Sivaganga",
+   10.06615,
+   78.76784,
+   1267885
+  ],
+  "Karaippudur": [
+   "Tamil Nadu",
+   "Tiruppur",
+   11.05674,
+   77.30613,
+   11520363
+  ],
+  "Karamadai": [
+   "Tamil Nadu",
+   "Coimbatore",
+   11.24058,
+   76.96009,
+   1267869
+  ],
+  "Karauli": [
+   "Rajasthan",
+   "Karauli",
+   26.49831,
+   77.02755,
+   1267819
+  ],
+  "Karawalnagar": [
+   "Delhi",
+   "North East Delhi",
+   28.72712,
+   77.27047,
+   10265057
+  ],
+  "Kariapatti": [
+   "Tamil Nadu",
+   "Virudhunagar",
+   9.67505,
+   78.09992,
+   1267745
+  ],
+  "Karimnagar": [
+   "Telangana",
+   "Karimnagar",
+   18.43915,
+   79.12856,
+   1267755
+  ],
+  "Karingal": [
+   "Tamil Nadu",
+   "Kanniyakumari",
+   8.23634,
+   77.24256,
+   8224696
+  ],
+  "Karnal": [
+   "Haryana",
+   "Karnal",
+   29.69197,
+   76.98448,
+   1267708
+  ],
+  "Karol Bagh": [
+   "Delhi",
+   "Central Delhi",
+   28.65136,
+   77.19072,
+   1267696
+  ],
+  "Karumandi Chellipalaiyam": [
+   "Tamil Nadu",
+   "Erode",
+   11.30191,
+   77.58603,
+   11522389
+  ],
+  "Karumattampatti": [
+   "Tamil Nadu",
+   "Coimbatore",
+   11.10933,
+   77.182,
+   1267661
+  ],
+  "Karur": [
+   "Tamil Nadu",
+   "Karur",
+   10.95771,
+   78.08095,
+   1267648
+  ],
+  "Kasganj": [
+   "Uttar Pradesh",
+   "Kasganj",
+   27.80882,
+   78.64579,
+   1267588
+  ],
+  "Kashipur": [
+   "Uttarakhand",
+   "Udham Singh Nagar",
+   29.21399,
+   78.95693,
+   1267579
+  ],
+  "Kasipalaiyam": [
+   "Tamil Nadu",
+   "Erode",
+   11.31984,
+   77.70971,
+   11522316
+  ],
+  "Katihar": [
+   "Bihar",
+   "Katihar",
+   25.53852,
+   87.57044,
+   1267480
+  ],
+  "Katpadi": [
+   "Tamil Nadu",
+   "Vellore",
+   12.96951,
+   79.14552,
+   1267456
+  ],
+  "Kattatturai": [
+   "Tamil Nadu",
+   "Kanniyakumari",
+   8.28486,
+   77.27551,
+   11655528
+  ],
+  "Kattivakkam": [
+   "Tamil Nadu",
+   "Chennai",
+   13.21667,
+   80.31667,
+   1267433
+  ],
+  "Kattumannarkoil": [
+   "Tamil Nadu",
+   "Cuddalore",
+   11.27631,
+   79.55784,
+   8223971
+  ],
+  "Kavali": [
+   "Andhra Pradesh",
+   "Nellore",
+   14.9163,
+   79.99449,
+   1267394
+  ],
+  "Kavanur": [
+   "Tamil Nadu",
+   "Kancheepuram",
+   12.99623,
+   80.07514,
+   1465873
+  ],
+  "Kaveripatnam": [
+   "Tamil Nadu",
+   "Krishnagiri",
+   12.42186,
+   78.2188,
+   1267385
+  ],
+  "Kayalpattinam": [
+   "Tamil Nadu",
+   "Thoothukkudi",
+   8.57143,
+   78.11992,
+   1267361
+  ],
+  "Keezhkulam": [
+   "Tamil Nadu",
+   "Kanniyakumari",
+   8.23073,
+   77.18626,
+   13494690
+  ],
+  "Kerkandi": [
+   "Tamil Nadu",
+   "Nilgiris",
+   11.36783,
+   76.74576,
+   11460573
+  ],
+  "Khambhat": [
+   "Gujarat",
+   "Anand",
+   22.31744,
+   72.61916,
+   1267090
+  ],
+  "Khamgaon": [
+   "Maharashtra",
+   "Buldhana",
+   20.70738,
+   76.56827,
+   1267084
+  ],
+  "Khammam": [
+   "Telangana",
+   "Khammam",
+   17.24767,
+   80.14368,
+   1267076
+  ],
+  "Khandwa": [
+   "Madhya Pradesh",
+   "Khandwa district",
+   21.82427,
+   76.35086,
+   1267031
+  ],
+  "Khanna": [
+   "Punjab",
+   "Ludhiana",
+   30.70547,
+   76.22196,
+   1267016
+  ],
+  "Kharagpur": [
+   "West Bengal",
+   "Paschim Medinipur",
+   22.33971,
+   87.32501,
+   1266976
+  ],
+  "Khardah": [
+   "West Bengal",
+   "North 24 Parganas",
+   22.71861,
+   88.37806,
+   1266945
+  ],
+  "Kharghar": [
+   "Maharashtra",
+   "Raigarh",
+   19.04979,
+   73.07024,
+   8133395
+  ],
+  "Khargone": [
+   "Madhya Pradesh",
+   "Khargone",
+   21.82292,
+   75.61394,
+   1266928
+  ],
+  "Khurja": [
+   "Uttar Pradesh",
+   "Bulandshahr",
+   28.25382,
+   77.85535,
+   1266607
+  ],
+  "Kil Bhuvanagiri": [
+   "Tamil Nadu",
+   "Cuddalore",
+   11.44216,
+   79.64763,
+   1275768
+  ],
+  "Kilakarai": [
+   "Tamil Nadu",
+   "Ramanathapuram",
+   9.23183,
+   78.78545,
+   1252646
+  ],
+  "Kilapavoor": [
+   "Tamil Nadu",
+   "Tenkasi district",
+   8.90862,
+   77.43112,
+   13494707
+  ],
+  "Kirari Sulemannagar": [
+   "Delhi",
+   "North West Delhi",
+   28.69736,
+   77.0648,
+   10263153
+  ],
+  "Kishanganj": [
+   "Bihar",
+   "Kishanganj",
+   26.10224,
+   87.95534,
+   1266489
+  ],
+  "Kishangarh": [
+   "Rajasthan",
+   "Ajmer",
+   26.59006,
+   74.85397,
+   1266486
+  ],
+  "Kochi": [
+   "Kerala",
+   "Ernakulam",
+   9.93988,
+   76.26022,
+   1273874
+  ],
+  "Kodaikanal": [
+   "Tamil Nadu",
+   "Dindigul",
+   10.23925,
+   77.48932,
+   1266425
+  ],
+  "Kohima": [
+   "Nagaland",
+   "Kohima",
+   25.67467,
+   94.11099,
+   1266366
+  ],
+  "Kolar": [
+   "Karnataka",
+   "Kolar",
+   13.13768,
+   78.12999,
+   1266305
+  ],
+  "Kolhapur": [
+   "Maharashtra",
+   "Kolhapur",
+   16.69563,
+   74.23167,
+   1266285
+  ],
+  "Kolkata": [
+   "West Bengal",
+   "Kolkata",
+   22.56263,
+   88.36304,
+   1275004
+  ],
+  "Kollam": [
+   "Kerala",
+   "Kollam",
+   8.88113,
+   76.58469,
+   1259091
+  ],
+  "Kollancode": [
+   "Tamil Nadu",
+   "Kanniyakumari",
+   8.28903,
+   77.10799,
+   13494718
+  ],
+  "Kollivayal": [
+   "Tamil Nadu",
+   "Nilgiris",
+   11.49984,
+   76.48152,
+   11456498
+  ],
+  "Kombai": [
+   "Tamil Nadu",
+   "Theni",
+   9.84745,
+   77.29603,
+   1266240
+  ],
+  "Kondalampatti": [
+   "Tamil Nadu",
+   "Salem",
+   11.63453,
+   78.12369,
+   11185658
+  ],
+  "Kondasamudram": [
+   "Tamil Nadu",
+   "Vellore",
+   12.94552,
+   78.87878,
+   11348644
+  ],
+  "Koothanallur": [
+   "Tamil Nadu",
+   "Thiruvarur",
+   10.7199,
+   79.5157,
+   1265400
+  ],
+  "Koothappar": [
+   "Tamil Nadu",
+   "Tiruchirappalli",
+   10.79709,
+   78.79231,
+   11185663
+  ],
+  "Korba": [
+   "Chhattisgarh",
+   "Korba",
+   22.3458,
+   82.69633,
+   1266122
+  ],
+  "Kot Kapura": [
+   "Punjab",
+   "Faridkot",
+   30.58061,
+   74.82609,
+   1265973
+  ],
+  "Kota": [
+   "Rajasthan",
+   "Kota",
+   25.18254,
+   75.83907,
+   1266049
+  ],
+  "Kotagiri": [
+   "Tamil Nadu",
+   "Nilgiris",
+   11.42072,
+   76.86035,
+   1266038
+  ],
+  "Kothanallur": [
+   "Tamil Nadu",
+   "Kanniyakumari",
+   8.27911,
+   77.30958,
+   13494691
+  ],
+  "Kotivakkam": [
+   "Tamil Nadu",
+   "Chengalpattu district",
+   12.97016,
+   80.25769,
+   1465829
+  ],
+  "Kotkapura": [
+   "Punjab",
+   "Faridkot",
+   30.5819,
+   74.83298,
+   7279734
+  ],
+  "Kottaikadu": [
+   "Tamil Nadu",
+   "Chengalpattu district",
+   12.25556,
+   79.98226,
+   11446369
+  ],
+  "Kottaikuppam": [
+   "Tamil Nadu",
+   "Villupuram",
+   11.96126,
+   79.83923,
+   11679803
+  ],
+  "Kottur": [
+   "Tamil Nadu",
+   "Coimbatore",
+   10.53646,
+   76.98034,
+   8224699
+  ],
+  "Kovilpatti": [
+   "Tamil Nadu",
+   "Thoothukkudi",
+   9.17167,
+   77.86989,
+   1265891
+  ],
+  "Kozhikode": [
+   "Kerala",
+   "Kozhikode",
+   11.24802,
+   75.7804,
+   1265873
+  ],
+  "Krishnagiri": [
+   "Tamil Nadu",
+   "Krishnagiri",
+   12.51921,
+   78.21382,
+   1265863
+  ],
+  "Krishnanagar": [
+   "West Bengal",
+   "Nadia",
+   23.40576,
+   88.49073,
+   1265859
+  ],
+  "Kukatpally": [
+   "Telangana",
+   "Medchal Malkajgiri",
+   17.48486,
+   78.41376,
+   1265767
+  ],
+  "Kulasegaram": [
+   "Tamil Nadu",
+   "Kanniyakumari",
+   8.36319,
+   77.29777,
+   1265742
+  ],
+  "Kulattuppalaiyam": [
+   "Tamil Nadu",
+   "Tiruppur",
+   10.76133,
+   77.58425,
+   11660715
+  ],
+  "Kulittalai": [
+   "Tamil Nadu",
+   "Karur",
+   10.93487,
+   78.41251,
+   1265723
+  ],
+  "Kullattur": [
+   "Tamil Nadu",
+   "Chengalpattu district",
+   12.94194,
+   80.19472,
+   1465872
+  ],
+  "Kulti": [
+   "West Bengal",
+   "Paschim Bardhaman",
+   23.73166,
+   86.84372,
+   1265711
+  ],
+  "Kumarapalaiyam": [
+   "Tamil Nadu",
+   "Erode",
+   11.5021,
+   77.25554,
+   11519456
+  ],
+  "Kumarapalayam": [
+   "Tamil Nadu",
+   "Namakkal",
+   11.44495,
+   77.71102,
+   8223943
+  ],
+  "Kumbakonam": [
+   "Tamil Nadu",
+   "Thanjavur",
+   10.96209,
+   79.39124,
+   1265683
+  ],
+  "Kuniyamuttur": [
+   "Tamil Nadu",
+   "Coimbatore",
+   10.96376,
+   76.95254,
+   11500547
+  ],
+  "Kurichchi": [
+   "Tamil Nadu",
+   "Coimbatore",
+   10.96085,
+   76.97379,
+   11500546
+  ],
+  "Kurinjippadi": [
+   "Tamil Nadu",
+   "Cuddalore",
+   11.55028,
+   79.59066,
+   1265504
+  ],
+  "Kurnool": [
+   "Andhra Pradesh",
+   "Kurnool",
+   15.82887,
+   78.03602,
+   1265491
+  ],
+  "Kushinagar": [
+   "Uttar Pradesh",
+   "Kushinagar",
+   26.74134,
+   83.88689,
+   12032137
+  ],
+  "Kuthalam": [
+   "Tamil Nadu",
+   "Mayiladuthurai district",
+   11.07431,
+   79.56222,
+   1265402
+  ],
+  "Kuzhithurai": [
+   "Tamil Nadu",
+   "Kanniyakumari",
+   8.31792,
+   77.19192,
+   1265387
+  ],
+  "Lakhimpur": [
+   "Uttar Pradesh",
+   "Kheri",
+   27.94822,
+   80.77935,
+   1265242
+  ],
+  "Lakkanahalli": [
+   "Tamil Nadu",
+   "Dharmapuri",
+   12.11202,
+   78.15384,
+   11344163
+  ],
+  "Lal Bahadur Nagar": [
+   "Telangana",
+   "Rangareddi",
+   17.34769,
+   78.55757,
+   7302826
+  ],
+  "Lalgudi": [
+   "Tamil Nadu",
+   "Tiruchirappalli",
+   10.87419,
+   78.81935,
+   1265163
+  ],
+  "Lalitpur": [
+   "Uttar Pradesh",
+   "Lalitpur",
+   24.69007,
+   78.41915,
+   1265157
+  ],
+  "Lalpettai": [
+   "Tamil Nadu",
+   "Cuddalore",
+   11.30088,
+   79.55612,
+   11679084
+  ],
+  "Latur": [
+   "Maharashtra",
+   "Latur",
+   18.39721,
+   76.56784,
+   1265014
+  ],
+  "Loni": [
+   "Uttar Pradesh",
+   "Ghaziabad",
+   28.75143,
+   77.29023,
+   1264773
+  ],
+  "Luckeesarai": [
+   "Bihar",
+   "Lakhisarai",
+   25.1765,
+   86.0947,
+   1264735
+  ],
+  "Lucknow": [
+   "Uttar Pradesh",
+   "Lucknow District",
+   26.83928,
+   80.92313,
+   1264733
+  ],
+  "Ludhiana": [
+   "Punjab",
+   "Ludhiana",
+   30.91204,
+   75.85379,
+   1264728
+  ],
+  "Machilipatnam": [
+   "Andhra Pradesh",
+   "Krishna",
+   16.18747,
+   81.13888,
+   1264637
+  ],
+  "Madambakkam": [
+   "Tamil Nadu",
+   "Kancheepuram",
+   12.8525,
+   80.04667,
+   1465910
+  ],
+  "Madanapalle": [
+   "Andhra Pradesh",
+   "Annamayya",
+   13.5503,
+   78.50288,
+   1264621
+  ],
+  "Madattukkulam": [
+   "Tamil Nadu",
+   "Tiruppur",
+   10.55869,
+   77.36597,
+   1264602
+  ],
+  "Madgaon": [
+   "Goa",
+   "South Goa",
+   15.27501,
+   73.95786,
+   1264588
+  ],
+  "Madhavaram": [
+   "Tamil Nadu",
+   "Chennai",
+   13.14819,
+   80.2314,
+   1465594
+  ],
+  "Madhurampur Dehri": [
+   "Bihar",
+   "Rohtas",
+   24.96899,
+   84.1964,
+   10834495
+  ],
+  "Madhyamgram": [
+   "West Bengal",
+   "North 24 Parganas",
+   22.68944,
+   88.44594,
+   1264543
+  ],
+  "Madipakkam": [
+   "Tamil Nadu",
+   "Chengalpattu district",
+   12.96226,
+   80.19864,
+   1465825
+  ],
+  "Madukkarai": [
+   "Tamil Nadu",
+   "Coimbatore",
+   10.90568,
+   76.96344,
+   1264524
+  ],
+  "Madukkur": [
+   "Tamil Nadu",
+   "Thanjavur",
+   10.48098,
+   79.39939,
+   1264523
+  ],
+  "Madurai": [
+   "Tamil Nadu",
+   "Madurai",
+   9.919,
+   78.11953,
+   1264521
+  ],
+  "Maduraivayal": [
+   "Tamil Nadu",
+   "Thiruvallur",
+   13.06306,
+   80.17194,
+   1465621
+  ],
+  "Madurantakam": [
+   "Tamil Nadu",
+   "Chengalpattu district",
+   12.51167,
+   79.88485,
+   1264520
+  ],
+  "Maduravoyal": [
+   "Tamil Nadu",
+   "Thiruvallur",
+   13.0675,
+   80.1632,
+   9972727
+  ],
+  "Mahabalipuram": [
+   "Tamil Nadu",
+   "Chengalpattu district",
+   12.62091,
+   80.19331,
+   1263997
+  ],
+  "Mahbubnagar": [
+   "Telangana",
+   "Mahbubnagar",
+   16.74385,
+   77.98597,
+   1264407
+  ],
+  "Mahesana": [
+   "Gujarat",
+   "Mahesana",
+   23.59864,
+   72.38472,
+   1264389
+  ],
+  "Maheshtala": [
+   "West Bengal",
+   "South 24 Parganas",
+   22.50862,
+   88.25322,
+   1348843
+  ],
+  "Mahoba": [
+   "Uttar Pradesh",
+   "Mahoba",
+   25.2905,
+   79.87533,
+   1264359
+  ],
+  "Mahuva": [
+   "Gujarat",
+   "Bhavnagar",
+   21.09007,
+   71.76904,
+   1264326
+  ],
+  "Mainpuri": [
+   "Uttar Pradesh",
+   "Mainpuri",
+   27.22857,
+   79.02882,
+   1264292
+  ],
+  "Makrana": [
+   "Rajasthan",
+   "Nagaur District",
+   27.04361,
+   74.72445,
+   1264206
+  ],
+  "Malappuram": [
+   "Kerala",
+   "Malappuram",
+   11.04199,
+   76.08154,
+   1264154
+  ],
+  "Malda": [
+   "West Bengal",
+   "Malda District",
+   25.00447,
+   88.14573,
+   1269723
+  ],
+  "Malegaon": [
+   "Maharashtra",
+   "Nashik Division",
+   20.54966,
+   74.53462,
+   1264115
+  ],
+  "Maler Kotla": [
+   "Punjab",
+   "Malerkotla",
+   30.5309,
+   75.87949,
+   1264111
+  ],
+  "Malkajgiri": [
+   "Telangana",
+   "Medchal Malkajgiri",
+   17.44781,
+   78.52633,
+   7302828
+  ],
+  "Mallasamudram": [
+   "Tamil Nadu",
+   "Namakkal",
+   11.49333,
+   78.03119,
+   1264047
+  ],
+  "Malout": [
+   "Punjab",
+   "Muktsar",
+   30.21121,
+   74.4818,
+   1264138
+  ],
+  "Mamsapuram": [
+   "Tamil Nadu",
+   "Virudhunagar",
+   9.49959,
+   77.58786,
+   13494697
+  ],
+  "Manali": [
+   "Tamil Nadu",
+   "Chennai",
+   13.16667,
+   80.26667,
+   1263968
+  ],
+  "Manamadurai": [
+   "Tamil Nadu",
+   "Sivaganga",
+   9.67318,
+   78.47096,
+   1263965
+  ],
+  "Manapparai": [
+   "Tamil Nadu",
+   "Tiruchirappalli",
+   10.60772,
+   78.42582,
+   1263952
+  ],
+  "Mancherial": [
+   "Telangana",
+   "Mancherial",
+   18.87074,
+   79.42863,
+   1263936
+  ],
+  "Mandapam": [
+   "Tamil Nadu",
+   "Ramanathapuram",
+   9.27571,
+   79.12362,
+   1263900
+  ],
+  "Mandoli": [
+   "Delhi",
+   "Shahdara",
+   28.70275,
+   77.30995,
+   10265071
+  ],
+  "Mandsaur": [
+   "Madhya Pradesh",
+   "Mandsaur",
+   24.07184,
+   75.06986,
+   1263834
+  ],
+  "Mandya": [
+   "Karnataka",
+   "Mandya",
+   12.5223,
+   76.89746,
+   1263814
+  ],
+  "Mangalagiri": [
+   "Andhra Pradesh",
+   "Guntur",
+   16.43083,
+   80.56815,
+   1263797
+  ],
+  "Mangalam": [
+   "Tamil Nadu",
+   "Tiruppur",
+   11.10052,
+   77.27124,
+   11520272
+  ],
+  "Mangaluru": [
+   "Karnataka",
+   "Dakshina Kannada",
+   12.91723,
+   74.85603,
+   1263780
+  ],
+  "Mango": [
+   "Jharkhand",
+   "Purbi Singhbhum",
+   22.8275,
+   86.21639,
+   13353441
+  ],
+  "Manjeri": [
+   "Kerala",
+   "Malappuram",
+   11.12018,
+   76.11996,
+   1263694
+  ],
+  "Manmad": [
+   "Maharashtra",
+   "Nashik Division",
+   20.25334,
+   74.43755,
+   1263664
+  ],
+  "Mannachanallur": [
+   "Tamil Nadu",
+   "Tiruchirappalli",
+   10.90988,
+   78.69927,
+   8223924
+  ],
+  "Mannarai": [
+   "Tamil Nadu",
+   "Tiruppur",
+   11.11723,
+   77.37256,
+   11520308
+  ],
+  "Mannargudi": [
+   "Tamil Nadu",
+   "Thiruvarur",
+   10.66626,
+   79.45064,
+   1263659
+  ],
+  "Mansa": [
+   "Punjab",
+   "Mansa",
+   29.98844,
+   75.40167,
+   1263622
+  ],
+  "Mappilaiurani": [
+   "Tamil Nadu",
+   "Thoothukkudi",
+   8.8359,
+   78.13518,
+   13494720
+  ],
+  "Maraimalainagar": [
+   "Tamil Nadu",
+   "Chengalpattu district",
+   12.79782,
+   80.02502,
+   13494723
+  ],
+  "Marakkanam": [
+   "Tamil Nadu",
+   "Villupuram",
+   12.19214,
+   79.94193,
+   1263564
+  ],
+  "Marthandam": [
+   "Tamil Nadu",
+   "Kanniyakumari",
+   8.30812,
+   77.22144,
+   11185837
+  ],
+  "Mathur": [
+   "Tamil Nadu",
+   "Chennai",
+   13.17097,
+   80.24759,
+   13494715
+  ],
+  "Mathura": [
+   "Uttar Pradesh",
+   "Mathura",
+   27.5035,
+   77.67215,
+   1263364
+  ],
+  "Mattigiri": [
+   "Tamil Nadu",
+   "Krishnagiri",
+   12.69795,
+   77.80832,
+   1263329
+  ],
+  "Mau": [
+   "Uttar Pradesh",
+   "Mau",
+   25.94167,
+   83.56111,
+   1263311
+  ],
+  "Mayiladuthurai": [
+   "Tamil Nadu",
+   "Mayiladuthurai district",
+   11.10354,
+   79.655,
+   1263247
+  ],
+  "Mechcheri": [
+   "Tamil Nadu",
+   "Salem",
+   11.83412,
+   77.94387,
+   8442536
+  ],
+  "Meddappakkam": [
+   "Tamil Nadu",
+   "Chengalpattu district",
+   12.91661,
+   80.19385,
+   1465870
+  ],
+  "Medinipur": [
+   "West Bengal",
+   "Paschim Medinipur",
+   22.42114,
+   87.32257,
+   1263220
+  ],
+  "Meenambakkam": [
+   "Tamil Nadu",
+   "Chengalpattu district",
+   12.98456,
+   80.1747,
+   9972728
+  ],
+  "Meerut": [
+   "Uttar Pradesh",
+   "Meerut",
+   28.98002,
+   77.70636,
+   1263214
+  ],
+  "Melmadai": [
+   "Tamil Nadu",
+   "Madurai",
+   9.92638,
+   78.15028,
+   11664489
+  ],
+  "Melur": [
+   "Tamil Nadu",
+   "Madurai",
+   10.03241,
+   78.3393,
+   1263151
+  ],
+  "Methukummal": [
+   "Tamil Nadu",
+   "Kanniyakumari",
+   8.30746,
+   77.15205,
+   13494701
+  ],
+  "Mettupalayam": [
+   "Tamil Nadu",
+   "Coimbatore",
+   11.29971,
+   76.93485,
+   1263103
+  ],
+  "Mettur": [
+   "Tamil Nadu",
+   "Salem",
+   11.78796,
+   77.8008,
+   1263101
+  ],
+  "Mhow": [
+   "Madhya Pradesh",
+   "Indore",
+   22.5589,
+   75.76543,
+   1263080
+  ],
+  "Milavittan": [
+   "Tamil Nadu",
+   "Thoothukkudi",
+   8.81928,
+   78.09087,
+   13494721
+  ],
+  "Minjur": [
+   "Tamil Nadu",
+   "Thiruvallur",
+   13.27951,
+   80.25815,
+   1263034
+  ],
+  "Miryalaguda": [
+   "Telangana",
+   "Nalgonda District",
+   16.8722,
+   79.56247,
+   1263012
+  ],
+  "Mirzapur": [
+   "Uttar Pradesh",
+   "Mirzapur",
+   25.1449,
+   82.56534,
+   1262995
+  ],
+  "Modinagar": [
+   "Uttar Pradesh",
+   "Ghaziabad",
+   28.83059,
+   77.57295,
+   8440756
+  ],
+  "Moga": [
+   "Punjab",
+   "Moga",
+   30.81383,
+   75.16878,
+   1262951
+  ],
+  "Mohali": [
+   "Punjab",
+   "Ajitgarh",
+   30.67995,
+   76.72211,
+   6992326
+  ],
+  "Molarband": [
+   "Delhi",
+   "South East",
+   28.50295,
+   77.31442,
+   10265190
+  ],
+  "Moradabad": [
+   "Uttar Pradesh",
+   "Moradabad",
+   28.83893,
+   78.77684,
+   1262801
+  ],
+  "Morena": [
+   "Madhya Pradesh",
+   "Morena",
+   26.49892,
+   77.99534,
+   1262771
+  ],
+  "Mormugao": [
+   "Goa",
+   "South Goa",
+   15.38914,
+   73.81491,
+   1263494
+  ],
+  "Morvi": [
+   "Gujarat",
+   "Morbi",
+   22.81731,
+   70.8377,
+   1262775
+  ],
+  "Mothihari": [
+   "Bihar",
+   "Purba Champaran",
+   26.64862,
+   84.91656,
+   1262710
+  ],
+  "Mugalivakkam": [
+   "Tamil Nadu",
+   "Kancheepuram",
+   13.02054,
+   80.16528,
+   1465623
+  ],
+  "Mukondapalli": [
+   "Tamil Nadu",
+   "Krishnagiri",
+   12.75142,
+   77.80169,
+   11333780
+  ],
+  "Muktsar": [
+   "Punjab",
+   "Muktsar",
+   30.47426,
+   74.5166,
+   1262578
+  ],
+  "Mulakumud": [
+   "Tamil Nadu",
+   "Kanniyakumari",
+   8.26809,
+   77.28599,
+   11655540
+  ],
+  "Mulanur": [
+   "Tamil Nadu",
+   "Tiruppur",
+   10.79426,
+   77.7115,
+   1262567
+  ],
+  "Mulugu": [
+   "Telangana",
+   "Mulugu",
+   18.191,
+   79.943,
+   12165955
+  ],
+  "Mumbai": [
+   "Maharashtra",
+   null,
+   19.07283,
+   72.88261,
+   1275339
+  ],
+  "Munger": [
+   "Bihar",
+   "Munger",
+   25.37459,
+   86.47455,
+   1262482
+  ],
+  "Muradnagar": [
+   "Uttar Pradesh",
+   "Ghaziabad",
+   28.78069,
+   77.49865,
+   1262453
+  ],
+  "Murugampalaiyam": [
+   "Tamil Nadu",
+   "Tiruppur",
+   11.08063,
+   77.32381,
+   11520292
+  ],
+  "Murwara": [
+   "Madhya Pradesh",
+   "Katni",
+   23.83776,
+   80.39405,
+   1262395
+  ],
+  "Musiri": [
+   "Tamil Nadu",
+   "Tiruchirappalli",
+   10.95299,
+   78.44427,
+   1262380
+  ],
+  "Mustafabad": [
+   "Delhi",
+   "North East Delhi",
+   28.71974,
+   77.26781,
+   10265061
+  ],
+  "Muthupet": [
+   "Tamil Nadu",
+   "Thiruvarur",
+   10.39505,
+   79.49353,
+   1262346
+  ],
+  "Muttanampalaiyam": [
+   "Tamil Nadu",
+   "Tiruppur",
+   11.08453,
+   77.3969,
+   11520318
+  ],
+  "Muttayyapuram": [
+   "Tamil Nadu",
+   "Thoothukkudi",
+   8.7498,
+   78.13112,
+   11676045
+  ],
+  "Muzaffarnagar": [
+   "Uttar Pradesh",
+   "Muzaffarnagar",
+   29.47091,
+   77.70332,
+   1262332
+  ],
+  "Muzaffarpur": [
+   "Bihar",
+   "Muzaffarpur",
+   26.12259,
+   85.39055,
+   1262330
+  ],
+  "Mysuru": [
+   "Karnataka",
+   "Mysore",
+   12.29791,
+   76.63925,
+   1262321
+  ],
+  "Nadiad": [
+   "Gujarat",
+   "Kheda",
+   22.69385,
+   72.86157,
+   1262292
+  ],
+  "Nagaon": [
+   "Assam",
+   "Nagaon",
+   26.35,
+   92.66667,
+   1261163
+  ],
+  "Nagapattinam": [
+   "Tamil Nadu",
+   "Nagapattinam",
+   10.76377,
+   79.84313,
+   1262260
+  ],
+  "Nagaur": [
+   "Rajasthan",
+   "Nagaur District",
+   27.20201,
+   73.73394,
+   1262216
+  ],
+  "Nagda": [
+   "Madhya Pradesh",
+   "Ujjain",
+   23.45834,
+   75.41759,
+   1262209
+  ],
+  "Nagercoil": [
+   "Tamil Nadu",
+   "Kanniyakumari",
+   8.17899,
+   77.43227,
+   1262204
+  ],
+  "Nagpur": [
+   "Maharashtra",
+   "Nagpur Division",
+   21.14631,
+   79.08491,
+   1262180
+  ],
+  "Naihati": [
+   "West Bengal",
+   "North 24 Parganas",
+   22.89396,
+   88.41521,
+   1262131
+  ],
+  "Najafgarh": [
+   "Delhi",
+   "South West Delhi",
+   28.60922,
+   76.97982,
+   1262111
+  ],
+  "Najibabad": [
+   "Uttar Pradesh",
+   "Bijnor",
+   29.61194,
+   78.34274,
+   1262109
+  ],
+  "Nalambur": [
+   "Tamil Nadu",
+   "Thiruvallur",
+   13.08667,
+   80.17028,
+   1466010
+  ],
+  "Nalgonda": [
+   "Telangana",
+   "Nalgonda District",
+   17.05439,
+   79.26707,
+   1262067
+  ],
+  "Nallavila": [
+   "Tamil Nadu",
+   "Kanniyakumari",
+   8.20549,
+   77.34439,
+   11655747
+  ],
+  "Nalloor": [
+   "Tamil Nadu",
+   "Kanniyakumari",
+   8.30638,
+   77.22398,
+   13494693
+  ],
+  "Nallur": [
+   "Tamil Nadu",
+   "Tiruppur",
+   11.1003,
+   77.39136,
+   11520454
+  ],
+  "Namagiripettai": [
+   "Tamil Nadu",
+   "Namakkal",
+   11.45513,
+   78.26818,
+   1262040
+  ],
+  "Namakkal": [
+   "Tamil Nadu",
+   "Namakkal",
+   11.22126,
+   78.16524,
+   1262039
+  ],
+  "Nambiyur": [
+   "Tamil Nadu",
+   "Erode",
+   11.35811,
+   77.32115,
+   1262034
+  ],
+  "Nanded": [
+   "Maharashtra",
+   "Nanded",
+   19.16023,
+   77.31497,
+   1261977
+  ],
+  "Nandurbar": [
+   "Maharashtra",
+   "Nandurbar",
+   21.36671,
+   74.24051,
+   1261931
+  ],
+  "Nandyal": [
+   "Andhra Pradesh",
+   "Nandyal",
+   15.47799,
+   78.4836,
+   1261927
+  ],
+  "Nangavaram": [
+   "Tamil Nadu",
+   "Karur",
+   10.86924,
+   78.53924,
+   11661969
+  ],
+  "Nangloi Jat": [
+   "Delhi",
+   "West Delhi",
+   28.67957,
+   77.06799,
+   1261913
+  ],
+  "Nanjikkottai": [
+   "Tamil Nadu",
+   "Thanjavur",
+   10.72925,
+   79.14245,
+   11607796
+  ],
+  "Naranammalpuram": [
+   "Tamil Nadu",
+   "Tirunelveli Kattabo",
+   8.75985,
+   77.73986,
+   11656142
+  ],
+  "Narasaraopet": [
+   "Andhra Pradesh",
+   "Palnadu",
+   16.23488,
+   80.04927,
+   1261848
+  ],
+  "Narasimhanaickenpalayam": [
+   "Tamil Nadu",
+   "Coimbatore",
+   11.11732,
+   76.93631,
+   11203608
+  ],
+  "Narasingapuram": [
+   "Tamil Nadu",
+   "Salem",
+   11.60379,
+   78.57782,
+   11685075
+  ],
+  "Naravarikuppam": [
+   "Tamil Nadu",
+   "Chennai",
+   13.19133,
+   80.18473,
+   1261835
+  ],
+  "Narela": [
+   "Delhi",
+   "North Delhi",
+   28.85267,
+   77.09288,
+   1261809
+  ],
+  "Narmadapuram": [
+   "Madhya Pradesh",
+   "Narmadapuram district",
+   22.74747,
+   77.72736,
+   1269939
+  ],
+  "Nashik": [
+   "Maharashtra",
+   "Nashik Division",
+   19.99727,
+   73.79096,
+   1261731
+  ],
+  "Natham": [
+   "Tamil Nadu",
+   "Dindigul",
+   10.22776,
+   78.22969,
+   1261705
+  ],
+  "Nattappettai": [
+   "Tamil Nadu",
+   "Kancheepuram",
+   12.81871,
+   79.74925,
+   11442994
+  ],
+  "Navadwip": [
+   "West Bengal",
+   "Nadia",
+   23.4067,
+   88.36861,
+   1261669
+  ],
+  "Navalpattu": [
+   "Tamil Nadu",
+   "Tiruchirappalli",
+   10.75051,
+   78.77626,
+   11663478
+  ],
+  "Navi Mumbai": [
+   "Maharashtra",
+   "Thane",
+   19.03681,
+   73.01582,
+   6619347
+  ],
+  "Navsari": [
+   "Gujarat",
+   "Navsari",
+   20.94237,
+   72.92467,
+   1261653
+  ],
+  "Nawada": [
+   "Bihar",
+   "Nawada",
+   24.8867,
+   85.54364,
+   1261631
+  ],
+  "Nayanakulam": [
+   "Tamil Nadu",
+   "Madurai",
+   9.96115,
+   78.13715,
+   11664530
+  ],
+  "Nazareth": [
+   "Tamil Nadu",
+   "Thoothukkudi",
+   8.56102,
+   77.97214,
+   1261564
+  ],
+  "Neelagiri": [
+   "Tamil Nadu",
+   "Thanjavur",
+   10.75943,
+   79.09337,
+   13494688
+  ],
+  "Neelambur": [
+   "Tamil Nadu",
+   "Coimbatore",
+   11.059,
+   77.08383,
+   11488307
+  ],
+  "Neelankarai": [
+   "Tamil Nadu",
+   "Chengalpattu district",
+   12.9495,
+   80.2592,
+   9212568
+  ],
+  "Nellikkuppam": [
+   "Tamil Nadu",
+   "Cuddalore",
+   11.77554,
+   79.67016,
+   1261532
+  ],
+  "Nellore": [
+   "Andhra Pradesh",
+   "Nellore",
+   14.44992,
+   79.98697,
+   1261529
+  ],
+  "Nerkunram": [
+   "Tamil Nadu",
+   "Chennai",
+   13.06194,
+   80.20944,
+   1466012
+  ],
+  "Nerupperichchal": [
+   "Tamil Nadu",
+   "Tiruppur",
+   11.16105,
+   77.37398,
+   11520202
+  ],
+  "New Delhi": [
+   "Delhi",
+   "New Delhi",
+   28.62137,
+   77.2148,
+   1261481
+  ],
+  "Neyveli": [
+   "Tamil Nadu",
+   "Cuddalore",
+   11.60877,
+   79.4994,
+   1261473
+  ],
+  "Neyyattinkara": [
+   "Kerala",
+   "Thiruvananthapuram",
+   8.39854,
+   77.08586,
+   1261470
+  ],
+  "Nilakottai": [
+   "Tamil Nadu",
+   "Dindigul",
+   10.165,
+   77.85024,
+   1261401
+  ],
+  "Nimach": [
+   "Rajasthan",
+   null,
+   24.45949,
+   74.86625,
+   8441115
+  ],
+  "Nirmal": [
+   "Telangana",
+   "Nirmal",
+   19.09685,
+   78.34407,
+   1261288
+  ],
+  "Nizamabad": [
+   "Telangana",
+   "Nizamabad",
+   18.67154,
+   78.0988,
+   1261258
+  ],
+  "Noida": [
+   "Uttar Pradesh",
+   "Gautam Buddha Nagar",
+   28.58,
+   77.33,
+   7279746
+  ],
+  "Nowrangapur": [
+   "Odisha",
+   "Nabarangpur",
+   19.23114,
+   82.54826,
+   1261162
+  ],
+  "Oddanchathiram": [
+   "Tamil Nadu",
+   "Dindigul",
+   10.48013,
+   77.74977,
+   8223974
+  ],
+  "Omalur": [
+   "Tamil Nadu",
+   "Salem",
+   11.74099,
+   78.04559,
+   1261049
+  ],
+  "Ongole": [
+   "Andhra Pradesh",
+   "Prakasam",
+   15.50357,
+   80.04454,
+   1261045
+  ],
+  "Ooty": [
+   "Tamil Nadu",
+   "Nilgiris",
+   11.4134,
+   76.69521,
+   1253993
+  ],
+  "Orai": [
+   "Uttar Pradesh",
+   "District Jalaun",
+   25.99023,
+   79.45334,
+   1261039
+  ],
+  "Ottakkadai": [
+   "Tamil Nadu",
+   "Madurai",
+   9.95795,
+   78.18863,
+   11664459
+  ],
+  "Pachchal": [
+   "Tamil Nadu",
+   "Tirupattur district",
+   12.51115,
+   78.55524,
+   11345757
+  ],
+  "Pacode": [
+   "Tamil Nadu",
+   "Kanniyakumari",
+   8.3352,
+   77.21361,
+   13494710
+  ],
+  "Padiyanallur": [
+   "Tamil Nadu",
+   "Thiruvallur",
+   13.20037,
+   80.17606,
+   1260925
+  ],
+  "Padmanabhapuram": [
+   "Tamil Nadu",
+   "Kanniyakumari",
+   8.24462,
+   77.32581,
+   1260918
+  ],
+  "Painkulam": [
+   "Tamil Nadu",
+   "Kanniyakumari",
+   8.26023,
+   77.17396,
+   13494708
+  ],
+  "Palaiyam": [
+   "Tamil Nadu",
+   "Dindigul",
+   10.72561,
+   78.13538,
+   11657965
+  ],
+  "Palaiyampatti": [
+   "Tamil Nadu",
+   "Virudhunagar",
+   9.53921,
+   78.09843,
+   11664942
+  ],
+  "Palakkad": [
+   "Kerala",
+   "Palakkad district",
+   10.77319,
+   76.65366,
+   1260728
+  ],
+  "Palakkodu": [
+   "Tamil Nadu",
+   "Dharmapuri",
+   12.30696,
+   78.07022,
+   1260793
+  ],
+  "Palakollu": [
+   "Andhra Pradesh",
+   "West Godavari",
+   16.5167,
+   81.73,
+   1260792
+  ],
+  "Palangarai": [
+   "Tamil Nadu",
+   "Tiruppur",
+   11.19782,
+   77.30583,
+   11520026
+  ],
+  "Palani": [
+   "Tamil Nadu",
+   "Dindigul",
+   10.45034,
+   77.5209,
+   1260671
+  ],
+  "Palanpur": [
+   "Gujarat",
+   "Banas Kantha",
+   24.17128,
+   72.43827,
+   1260777
+  ],
+  "Palappallam": [
+   "Tamil Nadu",
+   "Kanniyakumari",
+   8.20946,
+   77.24761,
+   13494696
+  ],
+  "Palavakkam": [
+   "Tamil Nadu",
+   "Chengalpattu district",
+   12.9535,
+   80.2572,
+   9212571
+  ],
+  "Palavansathu": [
+   "Tamil Nadu",
+   "Vellore",
+   12.89306,
+   79.13445,
+   13494706
+  ],
+  "Pali": [
+   "Rajasthan",
+   "Pali District",
+   25.77276,
+   73.32335,
+   1260716
+  ],
+  "Palladam": [
+   "Tamil Nadu",
+   "Tiruppur",
+   10.99175,
+   77.28633,
+   1260697
+  ],
+  "Pallappatti": [
+   "Tamil Nadu",
+   "Karur",
+   10.72057,
+   77.87951,
+   1260694
+  ],
+  "Pallavaram": [
+   "Tamil Nadu",
+   "Chengalpattu district",
+   12.96796,
+   80.15025,
+   1260692
+  ],
+  "Pallikaranai": [
+   "Tamil Nadu",
+   "Chengalpattu district",
+   12.9377,
+   80.2153,
+   9972729
+  ],
+  "Pallikonda": [
+   "Tamil Nadu",
+   "Vellore",
+   12.90518,
+   78.9427,
+   1260685
+  ],
+  "Pallipalayam": [
+   "Tamil Nadu",
+   "Namakkal",
+   11.36523,
+   77.76235,
+   8223942
+  ],
+  "Pallippatti": [
+   "Tamil Nadu",
+   "Dharmapuri",
+   11.9399,
+   78.40161,
+   1260681
+  ],
+  "Palugal": [
+   "Tamil Nadu",
+   "Kanniyakumari",
+   8.35362,
+   77.1859,
+   13494695
+  ],
+  "Palwal": [
+   "Haryana",
+   "Palwal",
+   28.14469,
+   77.32546,
+   1260637
+  ],
+  "Palwancha": [
+   "Telangana",
+   "Bhadradri Kothagudem",
+   17.58152,
+   80.67651,
+   7302847
+  ],
+  "Pamban": [
+   "Tamil Nadu",
+   "Ramanathapuram",
+   9.27904,
+   79.21086,
+   1260628
+  ],
+  "Pammal": [
+   "Tamil Nadu",
+   "Chengalpattu district",
+   12.975,
+   80.13472,
+   9972720
+  ],
+  "Panakkudi": [
+   "Tamil Nadu",
+   "Tirunelveli Kattabo",
+   8.322,
+   77.57711,
+   1260609
+  ],
+  "Panchkula": [
+   "Haryana",
+   "Panchkula",
+   30.69461,
+   76.8504,
+   6690108
+  ],
+  "Pandharpur": [
+   "Maharashtra",
+   "Solapur",
+   17.67924,
+   75.33098,
+   1260546
+  ],
+  "Pandit Deen Dayal Upadhyaya Nagar": [
+   "Uttar Pradesh",
+   "Chandauli District",
+   25.28307,
+   83.11968,
+   1262634
+  ],
+  "Panihati": [
+   "West Bengal",
+   "North 24 Parganas",
+   22.69089,
+   88.37404,
+   1260482
+  ],
+  "Panipat": [
+   "Haryana",
+   "Panipat",
+   29.38747,
+   76.96825,
+   1260476
+  ],
+  "Panruti": [
+   "Tamil Nadu",
+   "Cuddalore",
+   11.77662,
+   79.55269,
+   1260448
+  ],
+  "Panvel": [
+   "Maharashtra",
+   "Raigarh",
+   18.98878,
+   73.11013,
+   1260434
+  ],
+  "Papanasam": [
+   "Tamil Nadu",
+   "Thanjavur",
+   10.92687,
+   79.27056,
+   1260417
+  ],
+  "Pappakurichchi": [
+   "Tamil Nadu",
+   "Tiruchirappalli",
+   10.81366,
+   78.74813,
+   11662007
+  ],
+  "Paradip Garh": [
+   "Odisha",
+   "Jagatsinghpur",
+   20.31641,
+   86.6085,
+   1260393
+  ],
+  "Paralakhemundi": [
+   "Odisha",
+   "Gajapati",
+   18.77619,
+   84.09504,
+   1260390
+  ],
+  "Paramagudi": [
+   "Tamil Nadu",
+   "Ramanathapuram",
+   9.54633,
+   78.5907,
+   1260387
+  ],
+  "Paramathi Velur": [
+   "Tamil Nadu",
+   "Namakkal",
+   11.1916,
+   77.9563,
+   12501142
+  ],
+  "Parangipettai": [
+   "Tamil Nadu",
+   "Cuddalore",
+   11.49117,
+   79.76053,
+   8223969
+  ],
+  "Parassala": [
+   "Tamil Nadu",
+   null,
+   8.33869,
+   77.15422,
+   1260363
+  ],
+  "Paravai": [
+   "Tamil Nadu",
+   "Madurai",
+   9.96453,
+   78.0667,
+   11184590
+  ],
+  "Parbhani": [
+   "Maharashtra",
+   "Parbhani",
+   19.26855,
+   76.77081,
+   1260341
+  ],
+  "Parli Vaijnath": [
+   "Maharashtra",
+   "Bid",
+   18.85057,
+   76.53163,
+   1260290
+  ],
+  "Patan": [
+   "Gujarat",
+   "Patan",
+   23.8507,
+   72.12963,
+   1260173
+  ],
+  "Pathankot": [
+   "Punjab",
+   "Pathankot",
+   32.27484,
+   75.65287,
+   1260137
+  ],
+  "Patiala": [
+   "Punjab",
+   "Patiala",
+   30.33625,
+   76.3922,
+   1260107
+  ],
+  "Patna": [
+   "Bihar",
+   "Patna",
+   25.59408,
+   85.13563,
+   1260086
+  ],
+  "Pattamadai": [
+   "Tamil Nadu",
+   "Tirunelveli Kattabo",
+   8.67258,
+   77.58447,
+   11656271
+  ],
+  "Pattukkottai": [
+   "Tamil Nadu",
+   "Thanjavur",
+   10.42358,
+   79.31949,
+   1260040
+  ],
+  "Peddanayakkanpalaiyam": [
+   "Tamil Nadu",
+   "Salem",
+   11.65104,
+   78.50872,
+   1259965
+  ],
+  "Pennadam": [
+   "Tamil Nadu",
+   "Cuddalore",
+   11.40389,
+   79.24156,
+   1259917
+  ],
+  "Pennagaram": [
+   "Tamil Nadu",
+   "Dharmapuri",
+   12.13433,
+   77.89525,
+   1259916
+  ],
+  "Perambalur": [
+   "Tamil Nadu",
+   "Perambalur",
+   11.23333,
+   78.88333,
+   1259896
+  ],
+  "Peranampattu": [
+   "Tamil Nadu",
+   "Vellore",
+   12.9343,
+   78.7189,
+   1259892
+  ],
+  "Peravurani": [
+   "Tamil Nadu",
+   "Thanjavur",
+   10.29035,
+   79.20156,
+   1259890
+  ],
+  "Periya Semur": [
+   "Tamil Nadu",
+   "Erode",
+   11.36088,
+   77.68952,
+   11522307
+  ],
+  "Periyakottai": [
+   "Tamil Nadu",
+   "Tiruppur",
+   10.59095,
+   77.27967,
+   11578914
+  ],
+  "Periyakulam": [
+   "Tamil Nadu",
+   "Theni",
+   10.12268,
+   77.54372,
+   1259879
+  ],
+  "Periyanayakkanpalaiyam": [
+   "Tamil Nadu",
+   "Coimbatore",
+   11.15255,
+   76.95159,
+   1259878
+  ],
+  "Periyapatti": [
+   "Tamil Nadu",
+   "Namakkal",
+   11.20516,
+   78.15118,
+   11683679
+  ],
+  "Perundurai": [
+   "Tamil Nadu",
+   "Erode",
+   11.27564,
+   77.58794,
+   1259855
+  ],
+  "Perungudi": [
+   "Tamil Nadu",
+   "Chengalpattu district",
+   12.96095,
+   80.24094,
+   1465828
+  ],
+  "Perunkalattu": [
+   "Tamil Nadu",
+   "Chengalpattu district",
+   12.91823,
+   80.08245,
+   1465899
+  ],
+  "Phagwara": [
+   "Punjab",
+   "Kapurthala",
+   31.22452,
+   75.77387,
+   1259827
+  ],
+  "Phulwari Sharif": [
+   "Bihar",
+   "Patna",
+   25.57765,
+   85.07246,
+   13156931
+  ],
+  "Phusro": [
+   "Jharkhand",
+   "Bokaro",
+   23.75644,
+   86.0051,
+   11127930
+  ],
+  "Pilibhit": [
+   "Uttar Pradesh",
+   "District Pilibhit",
+   28.63124,
+   79.80436,
+   1259686
+  ],
+  "Pimpri": [
+   "Maharashtra",
+   "Pune Division",
+   18.62292,
+   73.80696,
+   1259652
+  ],
+  "Pimpri-Chinchwad": [
+   "Maharashtra",
+   "Pune Division",
+   18.61867,
+   73.80375,
+   7626690
+  ],
+  "Pithampur": [
+   "Madhya Pradesh",
+   "Indore",
+   22.60197,
+   75.69649,
+   7279595
+  ],
+  "Podaturpet": [
+   "Tamil Nadu",
+   "Thiruvallur",
+   13.28169,
+   79.48538,
+   11421465
+  ],
+  "Polichalur": [
+   "Tamil Nadu",
+   "Chengalpattu district",
+   12.98913,
+   80.14177,
+   13494705
+  ],
+  "Pollachi": [
+   "Tamil Nadu",
+   "Coimbatore",
+   10.65825,
+   77.0085,
+   1259440
+  ],
+  "Polur": [
+   "Tamil Nadu",
+   "Tiruvannamalai",
+   12.51217,
+   79.12405,
+   1259434
+  ],
+  "Ponmana": [
+   "Tamil Nadu",
+   "Kanniyakumari",
+   8.35525,
+   77.3283,
+   11655584
+  ],
+  "Ponnani": [
+   "Kerala",
+   "Malappuram",
+   10.76695,
+   75.92523,
+   1259411
+  ],
+  "Ponneri": [
+   "Tamil Nadu",
+   "Thiruvallur",
+   13.33868,
+   80.19487,
+   1259409
+  ],
+  "Poonamalle": [
+   "Tamil Nadu",
+   "Thiruvallur",
+   13.04888,
+   80.11488,
+   1259400
+  ],
+  "Porbandar": [
+   "Gujarat",
+   "Porbandar",
+   21.64219,
+   69.60929,
+   1259395
+  ],
+  "Port Blair": [
+   "Andaman and Nicobar Islands",
+   "South Andaman",
+   11.66613,
+   92.74635,
+   1259385
+  ],
+  "Porur": [
+   "Tamil Nadu",
+   "Thiruvallur",
+   13.03565,
+   80.15821,
+   1465622
+  ],
+  "Pottaneri Nallakavundanpatti": [
+   "Tamil Nadu",
+   "Salem",
+   11.80388,
+   77.85673,
+   11556532
+  ],
+  "Pottanur": [
+   "Tamil Nadu",
+   "Namakkal",
+   11.10983,
+   77.98883,
+   1259361
+  ],
+  "Prayagraj": [
+   "Uttar Pradesh",
+   "Prayagraj",
+   25.44478,
+   81.84322,
+   1278994
+  ],
+  "Proddatur": [
+   "Andhra Pradesh",
+   "YSR district",
+   14.7502,
+   78.54813,
+   1259312
+  ],
+  "Puducherry": [
+   "Puducherry",
+   "Puducherry",
+   11.93381,
+   79.82979,
+   1259425
+  ],
+  "Pudukkottai": [
+   "Tamil Nadu",
+   "Pudukkottai",
+   10.38128,
+   78.82141,
+   1259297
+  ],
+  "Pudupattanam": [
+   "Tamil Nadu",
+   "Chengalpattu district",
+   12.50855,
+   80.14976,
+   10766938
+  ],
+  "Pudur": [
+   "Tamil Nadu",
+   "Erode",
+   11.436,
+   77.67603,
+   11522093
+  ],
+  "Pugalur": [
+   "Tamil Nadu",
+   "Karur",
+   11.07401,
+   78.02095,
+   1259286
+  ],
+  "Puliyankannu": [
+   "Tamil Nadu",
+   "Ranipet district",
+   12.93922,
+   79.30787,
+   11441185
+  ],
+  "Puliyankudi": [
+   "Tamil Nadu",
+   "Tenkasi district",
+   9.17489,
+   77.39799,
+   1259263
+  ],
+  "Punasa": [
+   "Madhya Pradesh",
+   "Khandwa district",
+   22.23507,
+   76.39335,
+   1259239
+  ],
+  "Pune": [
+   "Maharashtra",
+   "Pune Division",
+   18.51957,
+   73.85535,
+   1259229
+  ],
+  "Punjai Puliyampatti": [
+   "Tamil Nadu",
+   "Erode",
+   11.35163,
+   77.16671,
+   1259222
+  ],
+  "Puri": [
+   "Odisha",
+   "Puri",
+   19.79825,
+   85.82494,
+   1259184
+  ],
+  "Purnia": [
+   "Bihar",
+   "Purnia",
+   25.77895,
+   87.47422,
+   1259166
+  ],
+  "Puruliya": [
+   "West Bengal",
+   "Puruliya",
+   23.33062,
+   86.36303,
+   1259163
+  ],
+  "Puth Kalan": [
+   "Delhi",
+   "North West Delhi",
+   28.7116,
+   77.07887,
+   10263050
+  ],
+  "Puzhal": [
+   "Tamil Nadu",
+   "Chennai",
+   13.16475,
+   80.20385,
+   13494717
+  ],
+  "Quthbullapur": [
+   "Telangana",
+   "Medchal Malkajgiri",
+   17.50107,
+   78.45818,
+   7302845
+  ],
+  "Raebareli": [
+   "Uttar Pradesh",
+   "District Raebareli",
+   26.2309,
+   81.23315,
+   1259064
+  ],
+  "Raichur": [
+   "Karnataka",
+   "Raichur",
+   16.20546,
+   77.35567,
+   1259012
+  ],
+  "Raiganj": [
+   "West Bengal",
+   "Uttar Dinajpur",
+   25.61281,
+   88.12449,
+   1259009
+  ],
+  "Raigarh": [
+   "Chhattisgarh",
+   "Raigarh",
+   21.89764,
+   83.3966,
+   1259005
+  ],
+  "Raipur": [
+   "Chhattisgarh",
+   "Raipur",
+   21.23333,
+   81.63333,
+   1258980
+  ],
+  "Raj-Nandgaon": [
+   "Chhattisgarh",
+   "Raj Nandgaon",
+   21.09687,
+   81.0289,
+   1258831
+  ],
+  "Rajakilpakkam": [
+   "Tamil Nadu",
+   "Chengalpattu district",
+   12.91944,
+   80.16972,
+   1465867
+  ],
+  "Rajamahendravaram": [
+   "Andhra Pradesh",
+   "East Godavari",
+   17.00517,
+   81.77784,
+   1258932
+  ],
+  "Rajapalayam": [
+   "Tamil Nadu",
+   "Virudhunagar",
+   9.45296,
+   77.55335,
+   1258916
+  ],
+  "Rajkot": [
+   "Gujarat",
+   "Rajkot",
+   22.29161,
+   70.79322,
+   1258847
+  ],
+  "Rajpur Sonarpur": [
+   "West Bengal",
+   "South 24 Parganas",
+   22.4382,
+   88.43205,
+   1255783
+  ],
+  "Rajpura": [
+   "Punjab",
+   "Patiala",
+   30.47856,
+   76.59284,
+   1258803
+  ],
+  "Rakkiyapalaiyam": [
+   "Tamil Nadu",
+   "Coimbatore",
+   11.10607,
+   76.94253,
+   11461746
+  ],
+  "Ramachettipalaiyam": [
+   "Tamil Nadu",
+   "Coimbatore",
+   10.95818,
+   76.92013,
+   11500549
+  ],
+  "Ramagundam": [
+   "Telangana",
+   "Peddapalli",
+   18.755,
+   79.474,
+   8347656
+  ],
+  "Ramanathapuram": [
+   "Tamil Nadu",
+   "Ramanathapuram",
+   9.37158,
+   78.83077,
+   1258740
+  ],
+  "Ramapuram": [
+   "Tamil Nadu",
+   "Thiruvallur",
+   13.03179,
+   80.18243,
+   13494722
+  ],
+  "Rameswaram": [
+   "Tamil Nadu",
+   "Ramanathapuram",
+   9.2885,
+   79.31271,
+   1258698
+  ],
+  "Ramgarh": [
+   "Jharkhand",
+   "Ramgarh",
+   23.6303,
+   85.52156,
+   1258686
+  ],
+  "Ramgundam": [
+   "Telangana",
+   "Peddapalli",
+   18.80084,
+   79.45206,
+   1258662
+  ],
+  "Rampur": [
+   "Uttar Pradesh",
+   "District Rampur",
+   28.81014,
+   79.02699,
+   1258599
+  ],
+  "Ranchi": [
+   "Jharkhand",
+   "Ranchi",
+   23.34316,
+   85.3094,
+   1258526
+  ],
+  "Ranebennur": [
+   "Karnataka",
+   "Haveri",
+   14.62239,
+   75.62951,
+   1258474
+  ],
+  "Raniganj": [
+   "Telangana",
+   "Hyderabad",
+   17.42841,
+   78.49361,
+   10524295
+  ],
+  "Ranipet": [
+   "Tamil Nadu",
+   "Ranipet district",
+   12.92471,
+   79.33331,
+   1258451
+  ],
+  "Rasapudipalem": [
+   "Andhra Pradesh",
+   "Visakhapatnam",
+   17.73308,
+   83.31622,
+   1258393
+  ],
+  "Rasipuram": [
+   "Tamil Nadu",
+   "Namakkal",
+   11.46009,
+   78.18635,
+   1258386
+  ],
+  "Ratlam": [
+   "Madhya Pradesh",
+   "Ratlam",
+   23.33033,
+   75.04032,
+   1258342
+  ],
+  "Raurkela Industrial Township": [
+   "Odisha",
+   "Sundargarh",
+   22.19994,
+   84.86176,
+   13308246
+  ],
+  "Rayachoti": [
+   "Andhra Pradesh",
+   "Annamayya",
+   14.05723,
+   78.75056,
+   1258291
+  ],
+  "Reddipalaiyam": [
+   "Tamil Nadu",
+   "Thiruvallur",
+   13.10778,
+   80.12056,
+   1466025
+  ],
+  "Reethapuram": [
+   "Tamil Nadu",
+   "Kanniyakumari",
+   8.1843,
+   77.24805,
+   13494704
+  ],
+  "Rewa": [
+   "Madhya Pradesh",
+   "Rewa",
+   24.53256,
+   81.29234,
+   1258182
+  ],
+  "Rewari": [
+   "Haryana",
+   "Rewari District",
+   28.199,
+   76.6183,
+   1258178
+  ],
+  "Rishra": [
+   "West Bengal",
+   "Hugli",
+   22.72394,
+   88.34563,
+   1258126
+  ],
+  "Robertsonpet": [
+   "Karnataka",
+   "Kolar",
+   12.95629,
+   78.27539,
+   1258109
+  ],
+  "Roha": [
+   "Maharashtra",
+   "Raigarh",
+   18.43687,
+   73.11964,
+   1258099
+  ],
+  "Rohini": [
+   "Delhi",
+   "North Delhi",
+   28.74322,
+   77.06778,
+   12069922
+  ],
+  "Rohtak": [
+   "Haryana",
+   "Rohtak",
+   28.89447,
+   76.58917,
+   1258076
+  ],
+  "Roorkee": [
+   "Uttarakhand",
+   "Haridwar",
+   29.86632,
+   77.89118,
+   1258044
+  ],
+  "Rourkela": [
+   "Odisha",
+   "Sundargarh",
+   22.22496,
+   84.86414,
+   1258315
+  ],
+  "Rudrapur": [
+   "Uttarakhand",
+   "Udham Singh Nagar",
+   28.98,
+   79.4,
+   8740322
+  ],
+  "Sadatpur Gujran": [
+   "Delhi",
+   "North East Delhi",
+   28.72834,
+   77.24817,
+   10263300
+  ],
+  "Saharanpur": [
+   "Uttar Pradesh",
+   "District Saharanpur",
+   29.9679,
+   77.54522,
+   1257806
+  ],
+  "Saharsa": [
+   "Bihar",
+   "Saharsa",
+   25.87498,
+   86.59611,
+   1257804
+  ],
+  "Sahibganj": [
+   "Jharkhand",
+   "Sahibganj",
+   25.24425,
+   87.63481,
+   1257794
+  ],
+  "Saint Thomas Mount": [
+   "Tamil Nadu",
+   "Chengalpattu district",
+   13.00334,
+   80.19614,
+   1257749
+  ],
+  "Salamedu": [
+   "Tamil Nadu",
+   "Villupuram",
+   11.90876,
+   79.49188,
+   11678557
+  ],
+  "Salangaippalaiyam": [
+   "Tamil Nadu",
+   "Erode",
+   11.42599,
+   77.57074,
+   11522157
+  ],
+  "Salem": [
+   "Tamil Nadu",
+   "Salem",
+   11.65376,
+   78.15538,
+   1257629
+  ],
+  "Samalapuram": [
+   "Tamil Nadu",
+   "Coimbatore",
+   11.07238,
+   77.19796,
+   11488277
+  ],
+  "Sambalpur": [
+   "Odisha",
+   "Sambalpur",
+   21.46527,
+   83.97573,
+   1257542
+  ],
+  "Sambhal": [
+   "Uttar Pradesh",
+   "Sambhal",
+   28.58498,
+   78.56959,
+   1257540
+  ],
+  "Samburvadakara": [
+   "Tamil Nadu",
+   "Tenkasi district",
+   8.99856,
+   77.38763,
+   1257530
+  ],
+  "Sanand": [
+   "Gujarat",
+   "Ahmadabad",
+   22.99227,
+   72.38177,
+   1257486
+  ],
+  "Sangli": [
+   "Maharashtra",
+   "Sangli",
+   16.85438,
+   74.56417,
+   1257416
+  ],
+  "Sangrur": [
+   "Punjab",
+   "Sangrur",
+   30.24506,
+   75.84488,
+   1257402
+  ],
+  "Sankagiri": [
+   "Tamil Nadu",
+   "Salem",
+   11.47599,
+   77.86637,
+   8224728
+  ],
+  "Sankarankovil": [
+   "Tamil Nadu",
+   "Tenkasi district",
+   9.17048,
+   77.54107,
+   1257379
+  ],
+  "Sankarapatti": [
+   "Tamil Nadu",
+   "Sivaganga",
+   10.0477,
+   78.74719,
+   11663179
+  ],
+  "Sankaraperi": [
+   "Tamil Nadu",
+   "Thoothukkudi",
+   8.83868,
+   78.10513,
+   13494703
+  ],
+  "Saravanampatti": [
+   "Tamil Nadu",
+   "Coimbatore",
+   11.07643,
+   77.00449,
+   11488243
+  ],
+  "Sardarshahr": [
+   "Rajasthan",
+   "Churu District",
+   28.44062,
+   74.491,
+   1257198
+  ],
+  "Sarni": [
+   "Madhya Pradesh",
+   "Betul",
+   22.10317,
+   78.17159,
+   10209444
+  ],
+  "Sasaram": [
+   "Bihar",
+   "Rohtas",
+   24.94942,
+   84.01645,
+   1257086
+  ],
+  "Satara": [
+   "Maharashtra",
+   "Satara Division",
+   17.68589,
+   73.99333,
+   1257055
+  ],
+  "Sathyamangalam": [
+   "Tamil Nadu",
+   "Erode",
+   11.50526,
+   77.23826,
+   1256989
+  ],
+  "Satna": [
+   "Madhya Pradesh",
+   "Satna",
+   24.57726,
+   80.82719,
+   1257022
+  ],
+  "Sattur": [
+   "Tamil Nadu",
+   "Virudhunagar",
+   9.35592,
+   77.92457,
+   1256995
+  ],
+  "Saugor": [
+   "Madhya Pradesh",
+   "Sagar",
+   23.83877,
+   78.73874,
+   1257845
+  ],
+  "Saunda": [
+   "Jharkhand",
+   "Ramgarh",
+   23.66453,
+   85.32694,
+   11626023
+  ],
+  "Sawai Madhopur": [
+   "Rajasthan",
+   "Sawai Madhopur",
+   26.02301,
+   76.34408,
+   1256949
+  ],
+  "Secunderabad": [
+   "Telangana",
+   "Medchal Malkajgiri",
+   17.50427,
+   78.54263,
+   1256922
+  ],
+  "Sehore": [
+   "Madhya Pradesh",
+   "Sehore",
+   23.2,
+   77.08333,
+   1256913
+  ],
+  "Senapparetti": [
+   "Tamil Nadu",
+   "Karur",
+   10.96251,
+   78.11324,
+   11657535
+  ],
+  "Sendamangalam": [
+   "Tamil Nadu",
+   "Namakkal",
+   11.28111,
+   78.23416,
+   1256857
+  ],
+  "Seoni": [
+   "Madhya Pradesh",
+   "Seoni",
+   22.08503,
+   79.55037,
+   1256826
+  ],
+  "Serilingampalle": [
+   "Telangana",
+   "Sangareddy",
+   17.49313,
+   78.30196,
+   7302856
+  ],
+  "Settiyarpatti": [
+   "Tamil Nadu",
+   "Virudhunagar",
+   9.3935,
+   77.49348,
+   11680678
+  ],
+  "Settur": [
+   "Tamil Nadu",
+   "Virudhunagar",
+   9.40564,
+   77.47841,
+   1256783
+  ],
+  "Sevilimedu": [
+   "Tamil Nadu",
+   "Kancheepuram",
+   12.80826,
+   79.68636,
+   11442958
+  ],
+  "Shahdol": [
+   "Madhya Pradesh",
+   "Shahdol",
+   23.29356,
+   81.3619,
+   1256739
+  ],
+  "Shahjanpur": [
+   "Uttar Pradesh",
+   "Shajahanpur",
+   27.88165,
+   79.90918,
+   1256728
+  ],
+  "Shahuwadi": [
+   "Maharashtra",
+   "Kolhapur",
+   16.90993,
+   73.94654,
+   12501195
+  ],
+  "Shamli": [
+   "Uttar Pradesh",
+   "Shamli",
+   29.4497,
+   77.30959,
+   1256671
+  ],
+  "Shantipur": [
+   "West Bengal",
+   "Nadia",
+   23.24723,
+   88.43302,
+   1256639
+  ],
+  "Shenkottai": [
+   "Tamil Nadu",
+   "Tenkasi district",
+   8.97741,
+   77.24633,
+   1256608
+  ],
+  "Shikohabad": [
+   "Uttar Pradesh",
+   "Firozabad",
+   27.108,
+   78.58661,
+   1256529
+  ],
+  "Shillong": [
+   "Meghalaya",
+   "East Khasi Hills",
+   25.56892,
+   91.88313,
+   1256523
+  ],
+  "Shimla": [
+   "Himachal Pradesh",
+   "Shimla",
+   31.10442,
+   77.16662,
+   1256237
+  ],
+  "Shivaji Nagar": [
+   "Maharashtra",
+   "Pune Division",
+   18.53017,
+   73.85263,
+   6943660
+  ],
+  "Shivamogga": [
+   "Karnataka",
+   "Shimoga",
+   13.93157,
+   75.56791,
+   1256515
+  ],
+  "Shivpuri": [
+   "Madhya Pradesh",
+   "Shivpuri",
+   25.42378,
+   77.66223,
+   1256451
+  ],
+  "Sholapur": [
+   "Maharashtra",
+   "Solapur",
+   17.67152,
+   75.91044,
+   1256436
+  ],
+  "Sholavandan": [
+   "Tamil Nadu",
+   "Madurai",
+   10.0216,
+   77.96087,
+   1274005
+  ],
+  "Sholinganallur": [
+   "Tamil Nadu",
+   "Chengalpattu district",
+   12.88996,
+   80.23127,
+   6693809
+  ],
+  "Sholinghur": [
+   "Tamil Nadu",
+   "Ranipet district",
+   13.1181,
+   79.42025,
+   1256435
+  ],
+  "Shrirampur": [
+   "West Bengal",
+   "Hugli",
+   22.75278,
+   88.34222,
+   1256422
+  ],
+  "Shyamnagar": [
+   "West Bengal",
+   "Hugli",
+   22.83333,
+   88.36667,
+   1256409
+  ],
+  "Sikar": [
+   "Rajasthan",
+   "Sikar District",
+   27.61206,
+   75.13996,
+   1256320
+  ],
+  "Silappadi": [
+   "Tamil Nadu",
+   "Dindigul",
+   10.39397,
+   78.00781,
+   11658143
+  ],
+  "Silchar": [
+   "Assam",
+   "Cachar",
+   24.82733,
+   92.79787,
+   1256287
+  ],
+  "Siliguri": [
+   "West Bengal",
+   "Darjeeling",
+   26.71004,
+   88.42851,
+   1256525
+  ],
+  "Silvassa": [
+   "Dadra and Nagar Haveli and Daman and Diu",
+   "Dadra & Nagar Haveli",
+   20.27386,
+   72.99673,
+   1256259
+  ],
+  "Singampunari": [
+   "Tamil Nadu",
+   "Sivaganga",
+   10.1862,
+   78.415,
+   8199699
+  ],
+  "Singanallur": [
+   "Tamil Nadu",
+   "Coimbatore",
+   10.99898,
+   77.03238,
+   1256184
+  ],
+  "Singrauli": [
+   "Madhya Pradesh",
+   "Singrauli",
+   24.19973,
+   82.67535,
+   7279754
+  ],
+  "Sirkazhi": [
+   "Tamil Nadu",
+   "Mayiladuthurai district",
+   11.23725,
+   79.73585,
+   1256075
+  ],
+  "Sirsa": [
+   "Haryana",
+   "Sirsa",
+   29.53489,
+   75.02898,
+   1256052
+  ],
+  "Sirsilla": [
+   "Telangana",
+   "Rajanna Sircilla",
+   18.38865,
+   78.81048,
+   1256039
+  ],
+  "Sirumugai": [
+   "Tamil Nadu",
+   "Coimbatore",
+   11.32137,
+   77.00521,
+   1256027
+  ],
+  "Sitapur": [
+   "Uttar Pradesh",
+   "Sitapur",
+   27.56192,
+   80.68265,
+   1255969
+  ],
+  "Sithurajapuram": [
+   "Tamil Nadu",
+   "Virudhunagar",
+   9.42137,
+   77.78732,
+   11184427
+  ],
+  "Sivaganga": [
+   "Tamil Nadu",
+   "Sivaganga",
+   9.84701,
+   78.48358,
+   1255953
+  ],
+  "Sivagiri": [
+   "Tamil Nadu",
+   "Tenkasi district",
+   9.34461,
+   77.42911,
+   1255951
+  ],
+  "Sivagirippatti": [
+   "Tamil Nadu",
+   "Dindigul",
+   10.45015,
+   77.53035,
+   11661417
+  ],
+  "Sivakasi": [
+   "Tamil Nadu",
+   "Virudhunagar",
+   9.44999,
+   77.79797,
+   1255947
+  ],
+  "Siwan": [
+   "Bihar",
+   "Siwan",
+   26.22096,
+   84.35609,
+   1255927
+  ],
+  "Sonipat": [
+   "Haryana",
+   "Sonipat",
+   28.99478,
+   77.01937,
+   1255744
+  ],
+  "Sopara": [
+   "Maharashtra",
+   "Palghar",
+   19.41578,
+   72.80076,
+   1255716
+  ],
+  "Soyibug": [
+   "Jammu and Kashmir",
+   "Badgam",
+   34.07677,
+   74.7057,
+   1430991
+  ],
+  "Sri Ganganagar": [
+   "Rajasthan",
+   "Ganganagar",
+   29.92009,
+   73.87496,
+   1271685
+  ],
+  "Srikakulam": [
+   "Andhra Pradesh",
+   "Srikakulam",
+   18.2989,
+   83.89751,
+   1255647
+  ],
+  "Srikalahasti": [
+   "Andhra Pradesh",
+   "Tirupati",
+   13.75514,
+   79.70143,
+   9408449
+  ],
+  "Srinagar": [
+   "Jammu and Kashmir",
+   "Srinagar",
+   34.08565,
+   74.80555,
+   1255634
+  ],
+  "Sriperumbudur": [
+   "Tamil Nadu",
+   "Kancheepuram",
+   12.96763,
+   79.94197,
+   1255630
+  ],
+  "Srivaikuntam": [
+   "Tamil Nadu",
+   "Thoothukkudi",
+   8.62931,
+   77.91281,
+   1255620
+  ],
+  "Srivilliputhur": [
+   "Tamil Nadu",
+   "Virudhunagar",
+   9.51272,
+   77.63369,
+   1255616
+  ],
+  "Sujangarh": [
+   "Rajasthan",
+   "Churu District",
+   27.7,
+   74.46667,
+   1255560
+  ],
+  "Suleswaranpatti": [
+   "Tamil Nadu",
+   "Coimbatore",
+   10.63885,
+   77.00843,
+   11563145
+  ],
+  "Sultan Pur Majra": [
+   "Delhi",
+   "North West Delhi",
+   28.68966,
+   77.07648,
+   13157013
+  ],
+  "Sultanpur": [
+   "Uttar Pradesh",
+   "District Sultanpur",
+   26.25788,
+   82.07269,
+   1255491
+  ],
+  "Sulur": [
+   "Tamil Nadu",
+   "Coimbatore",
+   11.02427,
+   77.12565,
+   1255484
+  ],
+  "Sundakkampalaiyam": [
+   "Tamil Nadu",
+   "Tiruppur",
+   10.56659,
+   77.21354,
+   11563175
+  ],
+  "Surampatti": [
+   "Tamil Nadu",
+   "Erode",
+   11.32726,
+   77.71122,
+   11522317
+  ],
+  "Surandai": [
+   "Tamil Nadu",
+   "Tenkasi district",
+   8.97574,
+   77.41923,
+   1255372
+  ],
+  "Surat": [
+   "Gujarat",
+   "Surat",
+   21.19594,
+   72.83023,
+   1255364
+  ],
+  "Surendranagar": [
+   "Gujarat",
+   "Surendranagar",
+   22.72706,
+   71.64856,
+   1255349
+  ],
+  "Suriapet": [
+   "Telangana",
+   "Suryapet",
+   17.14054,
+   79.62045,
+   1255344
+  ],
+  "Suryampalaiyam": [
+   "Tamil Nadu",
+   "Namakkal",
+   11.40445,
+   77.71227,
+   11522212
+  ],
+  "Tadepalligudem": [
+   "Andhra Pradesh",
+   "West Godavari",
+   16.81467,
+   81.52717,
+   1255264
+  ],
+  "Tadikombu": [
+   "Tamil Nadu",
+   "Dindigul",
+   10.43904,
+   77.95459,
+   8442529
+  ],
+  "Tadpatri": [
+   "Andhra Pradesh",
+   "Anantapur",
+   14.90832,
+   78.01031,
+   1255254
+  ],
+  "Tambaram": [
+   "Tamil Nadu",
+   "Chengalpattu district",
+   12.9246,
+   80.12707,
+   1255062
+  ],
+  "Tammampatti": [
+   "Tamil Nadu",
+   "Salem",
+   11.44126,
+   78.4887,
+   1255044
+  ],
+  "Tanda": [
+   "Uttar Pradesh",
+   "Ambedkar Nagar",
+   26.54953,
+   82.65841,
+   1255024
+  ],
+  "Tandoni": [
+   "Tamil Nadu",
+   "Karur",
+   10.92611,
+   78.0941,
+   11657313
+  ],
+  "Taramangalam": [
+   "Tamil Nadu",
+   "Salem",
+   11.69403,
+   77.97035,
+   1254910
+  ],
+  "Tattankuttai": [
+   "Tamil Nadu",
+   "Namakkal",
+   11.43518,
+   77.72369,
+   11522111
+  ],
+  "Tellicherry": [
+   "Kerala",
+   "Kannur",
+   11.74811,
+   75.4929,
+   1254780
+  ],
+  "Tevaram": [
+   "Tamil Nadu",
+   "Theni",
+   9.89666,
+   77.28092,
+   1254712
+  ],
+  "Thane": [
+   "Maharashtra",
+   "Thane",
+   19.19704,
+   72.96355,
+   1254661
+  ],
+  "Thanesar": [
+   "Haryana",
+   "Kurukshetra",
+   29.97323,
+   76.83214,
+   1254657
+  ],
+  "Thanjavur": [
+   "Tamil Nadu",
+   "Thanjavur",
+   10.78523,
+   79.13909,
+   1254649
+  ],
+  "Tharangambadi": [
+   "Tamil Nadu",
+   "Mayiladuthurai district",
+   11.02764,
+   79.85425,
+   1254904
+  ],
+  "Thenali": [
+   "Andhra Pradesh",
+   "Guntur",
+   16.24253,
+   80.63982,
+   1254757
+  ],
+  "Thenkasi": [
+   "Tamil Nadu",
+   "Tenkasi district",
+   8.96003,
+   77.31525,
+   1254744
+  ],
+  "Thimiri": [
+   "Tamil Nadu",
+   "Ranipet district",
+   12.82828,
+   79.30792,
+   8442323
+  ],
+  "Thiruthani": [
+   "Tamil Nadu",
+   "Thiruvallur",
+   13.17594,
+   79.61637,
+   1254342
+  ],
+  "Thiruthuraipoondi": [
+   "Tamil Nadu",
+   "Thiruvarur",
+   10.52819,
+   79.63268,
+   1254341
+  ],
+  "Thiruvaiyaru": [
+   "Tamil Nadu",
+   "Thanjavur",
+   10.88405,
+   79.10362,
+   1254590
+  ],
+  "Thiruvananthapuram": [
+   "Kerala",
+   "Thiruvananthapuram",
+   8.4855,
+   76.94924,
+   1254163
+  ],
+  "Thiruvarur": [
+   "Tamil Nadu",
+   "Thiruvarur",
+   10.77269,
+   79.6368,
+   1254589
+  ],
+  "Thoothukudi": [
+   "Tamil Nadu",
+   "Thoothukkudi",
+   8.76735,
+   78.13425,
+   8629640
+  ],
+  "Thorapadi": [
+   "Tamil Nadu",
+   "Vellore",
+   12.89154,
+   79.12381,
+   13494645
+  ],
+  "Thrissur": [
+   "Kerala",
+   "Thrissur District",
+   10.51667,
+   76.21667,
+   1254187
+  ],
+  "Thuraiyur": [
+   "Tamil Nadu",
+   "Tiruchirappalli",
+   11.14805,
+   78.59911,
+   8223939
+  ],
+  "Tindal": [
+   "Tamil Nadu",
+   "Erode",
+   11.31691,
+   77.67422,
+   11522441
+  ],
+  "Tindivanam": [
+   "Tamil Nadu",
+   "Villupuram",
+   12.234,
+   79.65551,
+   1254444
+  ],
+  "Tinnanur": [
+   "Tamil Nadu",
+   "Thiruvallur",
+   13.11448,
+   80.02713,
+   1254436
+  ],
+  "Tinsukia": [
+   "Assam",
+   "Tinsukia",
+   27.48905,
+   95.35992,
+   1254432
+  ],
+  "Tiruchchendur": [
+   "Tamil Nadu",
+   "Thoothukkudi",
+   8.49725,
+   78.11906,
+   1254390
+  ],
+  "Tiruchengode": [
+   "Tamil Nadu",
+   "Namakkal",
+   11.38016,
+   77.89444,
+   1254385
+  ],
+  "Tiruchirappalli": [
+   "Tamil Nadu",
+   "Tiruchirappalli",
+   10.8155,
+   78.69651,
+   1254388
+  ],
+  "Tirukkalikkunram": [
+   "Tamil Nadu",
+   "Chengalpattu district",
+   12.60799,
+   80.0555,
+   1254380
+  ],
+  "Tirukkoyilur": [
+   "Tamil Nadu",
+   "Kallakurichi district",
+   11.9662,
+   79.20259,
+   1254377
+  ],
+  "Tirumangalam": [
+   "Tamil Nadu",
+   "Madurai",
+   9.82307,
+   77.98381,
+   1254372
+  ],
+  "Tirumeshi": [
+   "Tamil Nadu",
+   "Thiruvallur",
+   13.05339,
+   80.05998,
+   1466093
+  ],
+  "Tirumuruganpundi": [
+   "Tamil Nadu",
+   "Tiruppur",
+   11.16493,
+   77.30838,
+   11520175
+  ],
+  "Tirunageswaram": [
+   "Tamil Nadu",
+   "Thanjavur",
+   10.96464,
+   79.4293,
+   11604632
+  ],
+  "Tirunelveli": [
+   "Tamil Nadu",
+   "Tirunelveli Kattabo",
+   8.72742,
+   77.6838,
+   1254361
+  ],
+  "Tirupati": [
+   "Andhra Pradesh",
+   "Tirupati",
+   13.63551,
+   79.41989,
+   1254360
+  ],
+  "Tirupattur": [
+   "Tamil Nadu",
+   "Tirupattur district",
+   12.49239,
+   78.56804,
+   1254354
+  ],
+  "Tiruppalai": [
+   "Tamil Nadu",
+   "Madurai",
+   9.97792,
+   78.13294,
+   11664417
+  ],
+  "Tirupparangunram": [
+   "Tamil Nadu",
+   "Madurai",
+   9.88151,
+   78.07306,
+   1254356
+  ],
+  "Tiruppur": [
+   "Tamil Nadu",
+   "Tiruppur",
+   11.11541,
+   77.35456,
+   1254348
+  ],
+  "Tiruppuvanam": [
+   "Tamil Nadu",
+   "Sivaganga",
+   9.82564,
+   78.25795,
+   1254347
+  ],
+  "Tiruttangal": [
+   "Tamil Nadu",
+   "Virudhunagar",
+   9.48333,
+   77.83333,
+   1254343
+  ],
+  "Tiruvallur": [
+   "Tamil Nadu",
+   "Thiruvallur",
+   13.14376,
+   79.90889,
+   1254331
+  ],
+  "Tiruvankod": [
+   "Tamil Nadu",
+   "Kanniyakumari",
+   8.24521,
+   77.301,
+   1254329
+  ],
+  "Tiruvannamalai": [
+   "Tamil Nadu",
+   "Tiruvannamalai",
+   12.22662,
+   79.07461,
+   1254327
+  ],
+  "Tiruvattar": [
+   "Tamil Nadu",
+   "Kanniyakumari",
+   8.33069,
+   77.26732,
+   11655515
+  ],
+  "Tiruverumbur": [
+   "Tamil Nadu",
+   "Tiruchirappalli",
+   10.79366,
+   78.76898,
+   11663359
+  ],
+  "Tiruvottiyur": [
+   "Tamil Nadu",
+   "Chennai",
+   13.15823,
+   80.30181,
+   1254320
+  ],
+  "Tisaiyanvilai": [
+   "Tamil Nadu",
+   "Tirunelveli Kattabo",
+   8.33702,
+   77.86776,
+   1254317
+  ],
+  "Titagarh": [
+   "West Bengal",
+   "North 24 Parganas",
+   22.74252,
+   88.37326,
+   1254309
+  ],
+  "Tittagudi": [
+   "Tamil Nadu",
+   "Cuddalore",
+   11.40717,
+   79.12216,
+   1254300
+  ],
+  "Tondalam": [
+   "Tamil Nadu",
+   "Nilgiris",
+   11.50137,
+   76.34983,
+   11453263
+  ],
+  "Tondi": [
+   "Tamil Nadu",
+   "Ramanathapuram",
+   9.74173,
+   79.01774,
+   1254249
+  ],
+  "Tonk": [
+   "Rajasthan",
+   "Tonk",
+   26.16638,
+   75.78824,
+   1254241
+  ],
+  "Triparappu": [
+   "Tamil Nadu",
+   "Kanniyakumari",
+   8.39479,
+   77.26588,
+   11655503
+  ],
+  "Tudiyalur": [
+   "Tamil Nadu",
+   "Coimbatore",
+   11.08159,
+   76.94464,
+   1254136
+  ],
+  "Tumkur": [
+   "Karnataka",
+   "Tumkur",
+   13.34136,
+   77.1022,
+   1254089
+  ],
+  "Turaiyur": [
+   "Tamil Nadu",
+   "Tiruchirappalli",
+   11.14968,
+   78.5987,
+   1254043
+  ],
+  "Tuvagudi": [
+   "Tamil Nadu",
+   "Tiruchirappalli",
+   10.74725,
+   78.82133,
+   11662151
+  ],
+  "Tyagadurgam": [
+   "Tamil Nadu",
+   "Kallakurichi district",
+   11.74114,
+   79.07698,
+   1254012
+  ],
+  "Udaipur": [
+   "Rajasthan",
+   "Udaipur",
+   24.58584,
+   73.71346,
+   1253986
+  ],
+  "Udangudi": [
+   "Tamil Nadu",
+   "Thoothukkudi",
+   8.42918,
+   78.02968,
+   1253972
+  ],
+  "Udgir": [
+   "Maharashtra",
+   "Latur",
+   18.39258,
+   77.11756,
+   1253958
+  ],
+  "Udhampur": [
+   "Jammu and Kashmir",
+   "Udhampur",
+   32.92431,
+   75.13573,
+   1253956
+  ],
+  "Udumalaippettai": [
+   "Tamil Nadu",
+   "Tiruppur",
+   10.58806,
+   77.24779,
+   1253944
+  ],
+  "Udupi": [
+   "Karnataka",
+   "Udupi",
+   13.33467,
+   74.74617,
+   1253952
+  ],
+  "Ujjain": [
+   "Madhya Pradesh",
+   "Ujjain",
+   23.18239,
+   75.77643,
+   1253914
+  ],
+  "Ulhasnagar": [
+   "Maharashtra",
+   "Thane",
+   19.21667,
+   73.15,
+   1253894
+  ],
+  "Ullagaram": [
+   "Tamil Nadu",
+   "Chengalpattu district",
+   12.979,
+   80.19703,
+   1465826
+  ],
+  "Uluberiya": [
+   "West Bengal",
+   "Haora",
+   22.4756,
+   88.09898,
+   1253880
+  ],
+  "Ulundurpet": [
+   "Tamil Nadu",
+   "Kallakurichi district",
+   11.69099,
+   79.2873,
+   1266511
+  ],
+  "Unamaucheri": [
+   "Tamil Nadu",
+   "Chengalpattu district",
+   12.8608,
+   80.10659,
+   1465888
+  ],
+  "Unnamalaikadai": [
+   "Tamil Nadu",
+   "Kanniyakumari",
+   8.29957,
+   77.24062,
+   13494709
+  ],
+  "Unnao": [
+   "Uttar Pradesh",
+   "District Unnao",
+   26.54706,
+   80.48781,
+   1253747
+  ],
+  "Uppal Kalan": [
+   "Telangana",
+   "Medchal Malkajgiri",
+   17.40577,
+   78.55911,
+   1253744
+  ],
+  "Usilampatti": [
+   "Tamil Nadu",
+   "Madurai",
+   9.96936,
+   77.78621,
+   1253671
+  ],
+  "Uttamapalaiyam": [
+   "Tamil Nadu",
+   "Theni",
+   9.80701,
+   77.32718,
+   1253635
+  ],
+  "Uttangarai": [
+   "Tamil Nadu",
+   "Krishnagiri",
+   12.26713,
+   78.53783,
+   1253634
+  ],
+  "Uttiramerur": [
+   "Tamil Nadu",
+   "Kancheepuram",
+   12.61433,
+   79.75748,
+   1253623
+  ],
+  "Uttukuli": [
+   "Tamil Nadu",
+   "Coimbatore",
+   10.65193,
+   76.9778,
+   11484545
+  ],
+  "V.S.K.Valasai (Dindigul-Dist.)": [
+   "Tamil Nadu",
+   "Dindigul",
+   10.31549,
+   78.15141,
+   8948694
+  ],
+  "Vadakarai Kil Pidagai": [
+   "Tamil Nadu",
+   "Tenkasi district",
+   9.04008,
+   77.27413,
+   11680724
+  ],
+  "Vadakkanandal": [
+   "Tamil Nadu",
+   "Kallakurichi district",
+   11.7817,
+   78.8354,
+   11184312
+  ],
+  "Vadakku Valliyur": [
+   "Tamil Nadu",
+   "Tirunelveli Kattabo",
+   8.38286,
+   77.61221,
+   1253605
+  ],
+  "Vadakku Viravanallur": [
+   "Tamil Nadu",
+   "Tirunelveli Kattabo",
+   8.69786,
+   77.51916,
+   1253127
+  ],
+  "Vadamadurai": [
+   "Tamil Nadu",
+   "Dindigul",
+   10.44081,
+   78.09784,
+   1253595
+  ],
+  "Vadavalli": [
+   "Tamil Nadu",
+   "Coimbatore",
+   11.02472,
+   76.8973,
+   11185892
+  ],
+  "Vadipatti": [
+   "Tamil Nadu",
+   "Madurai",
+   10.08481,
+   77.96113,
+   1253579
+  ],
+  "Vadodara": [
+   "Gujarat",
+   "Vadodara",
+   22.29941,
+   73.20812,
+   1253573
+  ],
+  "Valasaravakkam": [
+   "Tamil Nadu",
+   "Thiruvallur",
+   13.04394,
+   80.17251,
+   9972726
+  ],
+  "Valavanur": [
+   "Tamil Nadu",
+   "Villupuram",
+   11.92094,
+   79.58239,
+   1253490
+  ],
+  "Vallam": [
+   "Tamil Nadu",
+   "Thanjavur",
+   10.71988,
+   79.05981,
+   1253481
+  ],
+  "Valparai": [
+   "Tamil Nadu",
+   "Coimbatore",
+   10.32691,
+   76.95116,
+   1253472
+  ],
+  "Valsad": [
+   "Gujarat",
+   "Valsad",
+   20.61013,
+   72.93428,
+   1253468
+  ],
+  "Valvachatottam": [
+   "Tamil Nadu",
+   "Kanniyakumari",
+   8.28031,
+   77.25612,
+   11655531
+  ],
+  "Vandalur": [
+   "Tamil Nadu",
+   "Chengalpattu district",
+   12.8924,
+   80.08079,
+   1253454
+  ],
+  "Vandavasi": [
+   "Tamil Nadu",
+   "Tiruvannamalai",
+   12.50429,
+   79.60556,
+   1253452
+  ],
+  "Vandiyur": [
+   "Tamil Nadu",
+   "Madurai",
+   9.90917,
+   78.16088,
+   11664494
+  ],
+  "Vaniyambadi": [
+   "Tamil Nadu",
+   "Tirupattur district",
+   12.68162,
+   78.62014,
+   1253437
+  ],
+  "Vapi": [
+   "Gujarat",
+   "Valsad",
+   20.37175,
+   72.90493,
+   7279741
+  ],
+  "Varanasi": [
+   "Uttar Pradesh",
+   "Varanasi",
+   25.31668,
+   83.01041,
+   1253405
+  ],
+  "Vasco da Gama": [
+   "Goa",
+   "South Goa",
+   15.39585,
+   73.81568,
+   1253367
+  ],
+  "Vasudevanallur": [
+   "Tamil Nadu",
+   "Tenkasi district",
+   9.24171,
+   77.41177,
+   1253357
+  ],
+  "Vathirairuppu": [
+   "Tamil Nadu",
+   "Virudhunagar",
+   9.63528,
+   77.63889,
+   13494689
+  ],
+  "Vattalkundu": [
+   "Tamil Nadu",
+   "Dindigul",
+   10.16069,
+   77.75883,
+   1253352
+  ],
+  "Vazhapadi": [
+   "Tamil Nadu",
+   "Salem",
+   11.65541,
+   78.40117,
+   12519184
+  ],
+  "Vedaraniyam": [
+   "Tamil Nadu",
+   "Nagapattinam",
+   10.37208,
+   79.85095,
+   1253330
+  ],
+  "Vejalpur": [
+   "Gujarat",
+   "Panch Mahals",
+   22.69021,
+   73.56299,
+   1253315
+  ],
+  "Velampalaiyam": [
+   "Tamil Nadu",
+   "Tiruppur",
+   11.13764,
+   77.31064,
+   11520178
+  ],
+  "Vellakkinar": [
+   "Tamil Nadu",
+   "Coimbatore",
+   11.07364,
+   76.95663,
+   11461741
+  ],
+  "Vellakkovil": [
+   "Tamil Nadu",
+   "Tiruppur",
+   10.94627,
+   77.71242,
+   1253296
+  ],
+  "Vellalur": [
+   "Tamil Nadu",
+   "Coimbatore",
+   10.97747,
+   77.02601,
+   8441952
+  ],
+  "Vellore": [
+   "Tamil Nadu",
+   "Vellore",
+   12.9184,
+   79.13255,
+   1253286
+  ],
+  "Velur": [
+   "Tamil Nadu",
+   "Namakkal",
+   11.10825,
+   78.00113,
+   1253278
+  ],
+  "Vengattur": [
+   "Tamil Nadu",
+   "Thiruvallur",
+   13.09988,
+   79.93207,
+   1466089
+  ],
+  "Vengikkal": [
+   "Tamil Nadu",
+   "Tiruvannamalai",
+   12.26416,
+   79.06745,
+   11439700
+  ],
+  "Veraval": [
+   "Gujarat",
+   "Gir Somnath",
+   20.9077,
+   70.36786,
+   1253237
+  ],
+  "Verukulambu": [
+   "Tamil Nadu",
+   "Kanniyakumari",
+   8.29531,
+   77.29387,
+   11655546
+  ],
+  "Vettaikkaranpudur": [
+   "Tamil Nadu",
+   "Coimbatore",
+   10.56207,
+   76.91305,
+   1253219
+  ],
+  "Vettavalam": [
+   "Tamil Nadu",
+   "Tiruvannamalai",
+   12.10769,
+   79.24516,
+   1253217
+  ],
+  "Vidisha": [
+   "Madhya Pradesh",
+   "Vidisha",
+   23.52604,
+   77.81092,
+   1253200
+  ],
+  "Vijalpor": [
+   "Gujarat",
+   "Navsari",
+   20.92212,
+   72.90945,
+   13157141
+  ],
+  "Vijayapura": [
+   "Karnataka",
+   "Bijapur",
+   16.82442,
+   75.71537,
+   1275701
+  ],
+  "Vijayawada": [
+   "Andhra Pradesh",
+   "NTR",
+   16.50745,
+   80.6466,
+   1253184
+  ],
+  "Vikramasingapuram": [
+   "Tamil Nadu",
+   "Tirunelveli Kattabo",
+   8.71477,
+   77.39032,
+   1253180
+  ],
+  "Vilangudi": [
+   "Tamil Nadu",
+   "Madurai",
+   9.94578,
+   78.09352,
+   11664517
+  ],
+  "Vilankurichi": [
+   "Tamil Nadu",
+   "Coimbatore",
+   11.07147,
+   77.01729,
+   11186050
+  ],
+  "Vilattikulam": [
+   "Tamil Nadu",
+   "Thoothukkudi",
+   9.13227,
+   78.16635,
+   1253175
+  ],
+  "Villukuri": [
+   "Tamil Nadu",
+   "Kanniyakumari",
+   8.2226,
+   77.37323,
+   11186049
+  ],
+  "Villupuram": [
+   "Tamil Nadu",
+   "Villupuram",
+   11.93975,
+   79.49244,
+   1253166
+  ],
+  "Virakeralam": [
+   "Tamil Nadu",
+   "Coimbatore",
+   11.00772,
+   76.91262,
+   11461632
+  ],
+  "Virapandi": [
+   "Tamil Nadu",
+   "Tiruppur",
+   11.06247,
+   77.35076,
+   11520375
+  ],
+  "Virappanchathiram": [
+   "Tamil Nadu",
+   "Erode",
+   11.35314,
+   77.71253,
+   11522311
+  ],
+  "Virar": [
+   "Maharashtra",
+   "Palghar",
+   19.45591,
+   72.81136,
+   1253133
+  ],
+  "Viraraghavapuram": [
+   "Tamil Nadu",
+   "Thiruvallur",
+   13.07306,
+   80.10778,
+   1466021
+  ],
+  "Virnur": [
+   "Tamil Nadu",
+   "Salem",
+   11.84433,
+   77.8473,
+   11556470
+  ],
+  "Virudhachalam": [
+   "Tamil Nadu",
+   "Cuddalore",
+   11.51497,
+   79.32824,
+   8223970
+  ],
+  "Virudunagar": [
+   "Tamil Nadu",
+   "Virudhunagar",
+   9.58509,
+   77.95787,
+   1253113
+  ],
+  "Virugambakkam": [
+   "Tamil Nadu",
+   "Chennai",
+   13.04632,
+   80.19131,
+   1465809
+  ],
+  "Visakhapatnam": [
+   "Andhra Pradesh",
+   "Visakhapatnam",
+   17.68009,
+   83.20161,
+   1253102
+  ],
+  "Visharam": [
+   "Tamil Nadu",
+   "Ranipet district",
+   12.91808,
+   79.27756,
+   1253098
+  ],
+  "Viswanatham": [
+   "Tamil Nadu",
+   "Virudhunagar",
+   9.42952,
+   77.80032,
+   13494713
+  ],
+  "Vizianagaram": [
+   "Andhra Pradesh",
+   "Vizianagaram District",
+   18.11692,
+   83.41148,
+   1253084
+  ],
+  "Vriddhachalam": [
+   "Tamil Nadu",
+   "Cuddalore",
+   11.5183,
+   79.32411,
+   1253080
+  ],
+  "Walajapet": [
+   "Tamil Nadu",
+   "Ranipet district",
+   12.9251,
+   79.36626,
+   1252997
+  ],
+  "Warangal": [
+   "Telangana",
+   "Hanamkonda",
+   18.0,
+   79.58333,
+   1252948
+  ],
+  "Wardha": [
+   "Maharashtra",
+   "Wardha",
+   20.73933,
+   78.59784,
+   1252942
+  ],
+  "Wellington": [
+   "Tamil Nadu",
+   "Nilgiris",
+   11.36552,
+   76.78442,
+   1252887
+  ],
+  "Yamuna Nagar": [
+   "Haryana",
+   "Yamunanagar",
+   30.12796,
+   77.28371,
+   1252797
+  ],
+  "Yavatmal": [
+   "Maharashtra",
+   "Yavatmal",
+   20.39324,
+   78.13201,
+   1252770
+  ],
+  "Yelahanka": [
+   "Karnataka",
+   "Bangalore Urban",
+   13.10073,
+   77.59632,
+   1252758
+  ],
+  "Zerakpur": [
+   "Punjab",
+   "Ajitgarh",
+   30.65622,
+   76.82093,
+   6989891
+  ]
+ }
+}

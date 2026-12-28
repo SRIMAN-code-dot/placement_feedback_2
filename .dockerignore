@@ -1,0 +1,9 @@
+.git
+**/node_modules
+**/dist
+**/.env*
+data
+**/*.log
+test
+docs
+deployment
